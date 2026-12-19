@@ -2,11 +2,11 @@
 
 # Looks Right
 
-**Pronađi odeću i obuću koju ćeš zaista nositi.**
+**Pronađi odeću koju ćeš zaista nositi.**
 
 [Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **Srpski** · [Русский](README.ru.md) · [Українська](README.uk.md)
 
-Looks Right je AI skill za pametan izbor odeće i obuće. Kreni od omiljenih farmerki, fotografija garderobera ili nekoliko linkova iz prodavnica. Dobijaš precizan savet za veličinu, kombinacije od stvari koje već imaš ili realno poređenje ukupne cene sa dostavom, carinom i povratom.
+Looks Right je AI skill za izbor odeće i obuće. Kreni od bilo kog komada koji ti dobro stoji, fotografija stvari iz garderobera ili nekoliko linkova iz prodavnica. Dobijaš precizan savet za veličinu, kombinacije od stvari koje već imaš ili realno poređenje ukupne cene sa dostavom, carinom i povratom.
 
 [Sajt projekta](https://looks-right.github.io/sr/) · [Instalacija (Srpski)](INSTALL.sr.md) · [Verzija 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Sva izdanja i bete](https://github.com/almightypumpkin/looks-right/releases) · [Licenca (Apache-2.0)](../../LICENSE) · [Bezbednost](../../SECURITY.md)
 
@@ -19,15 +19,15 @@ Looks Right je AI skill za pametan izbor odeće i obuće. Kreni od omiljenih far
 | **Gemini (veb/telefon) i obični četovi** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.0 za Gemini i četove](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills i Claude veb** | [Looks Right 1.0.0](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili bilo kom drugom jeziku). *(Stalni linkovi uvek vode na poslednju **Stable** verziju; numerisane **Beta** verzije nalaze se na stranici [Releases](https://github.com/almightypumpkin/looks-right/releases).)*
+Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili bilo kom drugom jeziku). Ako ne znaš odakle da kreneš, samo napiši: **„Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.“** *(Stalni linkovi uvek vode na poslednju **Stable** verziju; numerisane **Beta** verzije nalaze se na stranici [Releases](https://github.com/almightypumpkin/looks-right/releases).)*
 
 ## Šta Looks Right može da uradi?
 
 - **Veličina i kroj:** Izmeri omiljeni komad korak po korak (čak i širinu jedne košulje i dužinu druge) i uporedi sa tabelom prodavca.
 - **Materijal i vrednost:** Pošalji deklaraciju ili link — uporedi sastav, izradu, održavanje i vrednost po redovnoj ceni.
-- **Garderober i kombinacije:** Pošalji fotografije u manjim grupama za katalog, otkrivanje duplikata, gotove autfite i plan kupovine.
-- **Prodavnice i proba:** Odvoj dubinu pretrage (*Quick / Thorough / Maximum*) od lokacije; posebno proveri dostupnost u radnji, preuzimanje (Click & Collect) i online zalihe.
-- **Ukupna cena i prevoz (forwarding):** Uporedi domaće radnje, direktnu dostavu i posrednike uz jasno razdvajanje potvrđenih troškova, carine/PDV-a i cene povrata.
+- **Garderober i kombinacije:** Pošalji fotografije u manjim grupama za katalog, otkrivanje duplikata, gotove kombinacije i plan kupovine.
+- **Prodavnice i proba:** Odvoj dubinu pretrage *(brza, detaljna ili maksimalna pretraga)* od lokacije; posebno proveri dostupnost u radnji, preuzimanje (Click & Collect) i online zalihe.
+- **Ukupna cena i prosleđivanje paketa (forwarding):** Uporedi domaće radnje, direktnu dostavu i posrednike uz jasno razdvajanje potvrđenih troškova, carine/PDV-a i cene povrata.
 
 ### Primer upita
 
@@ -37,4 +37,4 @@ Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili
 
 [Prijavi problem](../../SUPPORT.md) · [Predloži ispravku](../../CONTRIBUTING.md) · [Istorija verzija](../../CHANGELOG.md) · [Licenca (Apache-2.0)](../../LICENSE) · [Napomena](../../NOTICE)
 
-*Nezavisan informativni vodič pod licencom [Apache-2.0](../../LICENSE) (vidi [NOTICE](../../NOTICE)). Nije povezan sa pomenutim brendovima, prodavnicama niti kuririma; aktuelne cene, veličine, carinu i uslove povrata uvek proveri na zvaničnom sajtu prodavca. Primetio si grešku? [Otvori Issue na GitHub-u](https://github.com/almightypumpkin/looks-right/issues/new/choose).*
+*Nezavisan informativni skill pod licencom [Apache-2.0](../../LICENSE) (vidi [NOTICE](../../NOTICE)). Nije povezan ni sa jednim pomenutim brendom, prodavnicom niti kurirskom službom; aktuelne cene, veličine, carinu i uslove povrata uvek proveri na zvaničnom sajtu prodavca. Primetio si grešku? [Otvori Issue na GitHub-u](https://github.com/almightypumpkin/looks-right/issues/new/choose).*

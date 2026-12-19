@@ -6,7 +6,7 @@
 
 [Deutsch](docs/i18n/README.de.md) · **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Italiano](docs/i18n/README.it.md) · [Polski](docs/i18n/README.pl.md) · [Srpski](docs/i18n/README.sr.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md)
 
-Looks Right is an AI skill for choosing clothes and shoes. Start with a favourite pair of jeans, a photo of your wardrobe or a few product links. Get a size recommendation, an outfit you can put together today or a comparison of what you’d pay to have each option delivered.
+Looks Right is an AI skill for choosing clothes and shoes. Start with a garment that fits you well, photos of clothes from your wardrobe or a few product links. Get a size recommendation, an outfit you can put together today or a comparison of what you’d pay to have each option delivered.
 
 [Website](https://looks-right.github.io/) · [Installation](INSTALL.md) · [What’s new in 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Technical details](#technical-details) · [License](LICENSE) · [Security](SECURITY.md)
 
@@ -19,7 +19,7 @@ Looks Right is an AI skill for choosing clothes and shoes. Start with a favourit
 | **Gemini (web/phone) & regular chats** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.0 for Gemini & Chats](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills & Claude web** | [Looks Right 1.0.0](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“What can you help me with?”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
+Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“Where should we start? Show me what you can help with.”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
 
 > **Spotted a changed store, missing market or rough edge?** [Open an issue](https://github.com/almightypumpkin/looks-right/issues/new/choose) (fictional examples only) — real-world tests directly shape the next release.
 
@@ -101,4 +101,4 @@ For a live search, Looks Right checks official pages for the requested market, p
 
 [Report a problem](SUPPORT.md) · [Suggest a correction](CONTRIBUTING.md) · [License (Apache-2.0)](LICENSE) · [Notice & non-affiliation](NOTICE) · [Security](SECURITY.md)
 
-*Independent informational reference licensed under [Apache-2.0](LICENSE) (see [NOTICE](NOTICE)). Not affiliated with or endorsed by any listed brand, retailer, mall or carrier; verify live prices, sizing, taxes and return terms on official seller pages.*
+*Independent informational skill licensed under [Apache-2.0](LICENSE) (see [NOTICE](NOTICE)). Not affiliated with or endorsed by any listed brand, retailer, mall or carrier; verify live prices, sizing, taxes and return terms on official seller pages.*

@@ -2,7 +2,7 @@
 
 [Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · [Español](INSTALL.es.md) · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · **Srpski** · [Русский](INSTALL.ru.md) · [Українська](INSTALL.uk.md)
 
-[Pregled](README.sr.md) · [Puno uputstvo na engleskom](../../INSTALL.md) · [Pomoć i Issues](../../SUPPORT.md)
+[Sajt projekta](https://looks-right.github.io/sr/) · [Pregled](README.sr.md) · [Puno uputstvo na engleskom](../../INSTALL.md) · [Pomoć i Issues](../../SUPPORT.md)
 
 ## 1. Izaberi jednu arhivu
 
@@ -13,6 +13,8 @@
 
 Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabele iznad. [SHA-256 sume](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
 
+**Kanali izdanja:** stabilna izdanja (`1.0.0`, **Latest**) uvek stoje iza stalnih linkova iznad. Numerisane **Beta** verzije (`major.minor.patch-beta.N`, **Pre-release**) nalaze se na [stranici Releases](https://github.com/almightypumpkin/looks-right/releases) i nikada ne menjaju Stable linkove.
+
 ## 2. Instalacija po aplikaciji
 
 ### Gemini (pregledač i telefon)
@@ -20,11 +22,11 @@ Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabe
 2. Otvori [gemini.google.com](https://gemini.google.com/) u pregledaču na istom nalogu koji koristiš na telefonu.
 3. Otvori **Meni → Customize → Skills**. Ako već postoji stari `looks-right`, prvo ga obriši i osveži stranicu.
 4. Klikni **Create → Upload**, izaberi ZIP, proveri da je ime `looks-right` i sačuvaj.
-5. U novom četu ukucaj **`@`** i izaberi čip **`looks-right`** *(Gemini je prebacio skill-ove i konektore sa `/` na `@`)*.
+5. U novom četu ukucaj **`@`** i izaberi stavku **`looks-right`** iz menija *(Gemini je prebacio skill-ove i konektore sa `/` na `@` — izaberi iz padajućeg menija umesto da nalepiš običan tekst)*.
 
-> **Poznat Gemini bag (`Share skill` → `No files found`):** ne klikći *Share skill*, jer to prebacuje paket na Google Drive i prekida čitanje priloženih fajlova. Umesto toga podeli direktan GitHub link na ZIP. Rešenje ako se desi: obriši skill, osveži stranicu i otpremi ZIP ponovo bez deljenja.
+> **Poznat Gemini bag (`Share skill` → `No files found`):** nemoj kliknuti *Share skill*, jer to prebacuje paket na Google Drive i ukida pristup pratećim fajlovima skilla. Umesto toga podeli link ka [ovoj stranici](https://looks-right.github.io/sr/) ili direktan GitHub link na ZIP. Rešenje ako se desi: obriši skill, osveži stranicu i otpremi ZIP ponovo bez deljenja.
 
-> **Provera stranica proizvoda u Gemini-ju:** kada Looks Right na kraju pretrage ponudi 1–3 linka da ih vratiš u čet, nalepi ih nazad u isti razgovor kako bi Gemini čitač direktno očitao šifru artikla (SKU), boju, deklaraciju i veličine (živ popust i aktivno dugme veličine ipak proveri okom ili pošalji skrinšot).
+> **Provera stranica proizvoda u Gemini-ju:** kada Looks Right na kraju pretrage ponudi 1–3 linka da ih vratiš u čet, nalepi ih nazad u isti razgovor kako bi Gemini čitač direktno očitao šifru artikla (SKU), boju, deklaraciju i veličine (aktuelnu cenu na sniženju i dostupnost broja ipak proveri u pregledaču ili pošalji snimak ekrana).
 
 ### Obični četovi (Gems, Custom GPTs, Claude/ChatGPT Projects, Open WebUI)
 1. Raspakuj [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip).
@@ -41,5 +43,8 @@ Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabe
 - **Claude:** uključi `+ → Web search`, **Google Drive** u **Connectors** i **Code execution** u podešavanjima.
 - **ChatGPT:** poveži **Google Drive** u **Settings → Apps & Connectors** i po želji uključi **Memory**.
 
-## 4. Brza provera
-U novom četu bez interneta izaberi skill i zatraži verziju iz `SKILL.md` i prvi ID iz `online-leads`. Očekivano: **`1.0.0`** i **`US-006`**.
+## 4. Prva poruka i brza provera
+
+> Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.
+
+Da proveriš da li su i prateći fajlovi čitljivi, u novom četu bez veb pretrage izaberi skill i zatraži verziju iz `SKILL.md` i prvi ID iz `online-leads`. Očekivano: **`1.0.0`** i **`US-006`**.

@@ -2,7 +2,7 @@
 
 **Deutsch** · [English](../../INSTALL.md) · [Español](INSTALL.es.md) · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · [Srpski](INSTALL.sr.md) · [Русский](INSTALL.ru.md) · [Українська](INSTALL.uk.md)
 
-[Übersicht](README.de.md) · [Englische Vollversion](../../INSTALL.md) · [Hilfe & Issues](../../SUPPORT.md)
+[Website](https://looks-right.github.io/de/) · [Übersicht](README.de.md) · [Englische Vollversion](../../INSTALL.md) · [Hilfe & Issues](../../SUPPORT.md)
 
 ## 1. Das richtige Paket wählen
 
@@ -22,11 +22,11 @@ Nutze nicht **Code → Download ZIP** für Gemini — lade direkt eine der Relea
 2. Öffne [gemini.google.com](https://gemini.google.com/) im Browser mit demselben Konto wie in der App.
 3. Öffne **Menü → Anpassen (Customize) → Skills** und lösche eine ältere `looks-right`-Kopie (danach Seite neu laden).
 4. Wähle **Erstellen → Hochladen**, lade das ZIP hoch, prüfe den Namen `looks-right` und speichere.
-5. Tippe in einem neuen Chat **`@`** und wähle den Chip **`looks-right`** *(Gemini nutzt jetzt `@` statt `/` für Skills und Konnektoren)*.
+5. Tippe in einem neuen Chat **`@`** und wähle den Eintrag **`looks-right`** aus dem Menü *(Gemini nutzt jetzt `@` statt `/` für Skills und Konnektoren)*.
 
-> **Bekannter Gemini-Bug (`Share skill` → `No files found`):** Klicke nicht auf *Share skill* — das verschiebt das Paket auf Google Drive und bricht den Zugriff auf die Referenzdateien. Teile stattdessen den direkten GitHub-ZIP-Link. Zum Beheben: Skill löschen, Seite neu laden, ZIP neu hochladen.
+> **Bekannter Gemini-Bug (`Share skill` → `No files found`):** Klicke nicht auf *Share skill* — das verschiebt das Paket auf Google Drive, wodurch der Chat den Zugriff auf die Referenzdateien verliert. Teile stattdessen den Link zu [dieser Seite](https://looks-right.github.io/de/) oder den direkten GitHub-ZIP-Link. Zum Beheben: Skill löschen, Seite neu laden und das ZIP neu hochladen, ohne es zu teilen.
 
-> **Produktkarten in Gemini prüfen:** Wenn Looks Right am Ende einer Suche 1–3 Produktlinks zum Zurücksenden ausgibt, füge sie direkt wieder in denselben Chat ein — der URL-Reader von Gemini liest Artikelnummer, Farbe, Material und Größentabelle direkt aus (prüfe Live-Preis und aktive Größen trotzdem kurz im Browser oder per Screenshot).
+> **Produktkarten in Gemini prüfen:** Wenn Looks Right am Ende einer Suche 1–3 Produktlinks zum Zurücksenden ausgibt, füge sie direkt wieder in denselben Chat ein — der URL-Reader von Gemini liest Artikelnummer, Farbe, Material und Größentabelle direkt aus (prüfe den aktuellen Preis und verfügbare Größen trotzdem kurz im Browser oder per Screenshot).
 
 ### Standard-Chats (Gems, Custom GPTs, Claude/ChatGPT Projects, Open WebUI)
 1. Entpacke [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip).
@@ -43,5 +43,8 @@ Nutze nicht **Code → Download ZIP** für Gemini — lade direkt eine der Relea
 - **Claude:** Aktiviere `+ → Web search`, optional **Google Drive** unter **Connectors** und **Code execution** in den Einstellungen.
 - **ChatGPT:** Optional **Google Drive** unter **Einstellungen → Apps & Connectors** und **Memory** aktivieren.
 
-## 4. Kurzer Funktionstest
-Wähle den Skill im neuen Chat (ohne Websuche) und frage nach der Version in `SKILL.md` sowie der ersten Daten-ID in `online-leads`. Erwartetes Ergebnis: **`1.0.0`** und **`US-006`**.
+## 4. Erste Nachricht & Funktionstest
+
+> Wo fangen wir an? Zeig mir, wobei du mir helfen kannst.
+
+Um zu prüfen, ob auch die Referenzdateien lesbar sind, wähle den Skill in einem neuen Chat ohne Websuche und frage nach der Version in `SKILL.md` sowie der ersten Daten-ID in `online-leads`. Erwartetes Ergebnis: **`1.0.0`** und **`US-006`**.

@@ -2,7 +2,7 @@
 
 [Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · [Español](INSTALL.es.md) · [Français](INSTALL.fr.md) · **Italiano** · [Polski](INSTALL.pl.md) · [Srpski](INSTALL.sr.md) · [Русский](INSTALL.ru.md) · [Українська](INSTALL.uk.md)
 
-[Panoramica](README.it.md) · [Guida completa in inglese](../../INSTALL.md) · [Supporto & Issues](../../SUPPORT.md)
+[Sito web](https://looks-right.github.io/it/) · [Panoramica](README.it.md) · [Guida completa in inglese](../../INSTALL.md) · [Supporto & Issues](../../SUPPORT.md)
 
 ## 1. Scegli il pacchetto
 
@@ -13,6 +13,8 @@
 
 Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei file qui sopra. [Checksum SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
 
+**Canali di rilascio:** le versioni stabili (`1.0.0`, **Latest**) alimentano sempre i link permanenti qui sopra. Le versioni **Beta** numerate (`major.minor.patch-beta.N`, **Pre-release**) sono nella [pagina Releases](https://github.com/almightypumpkin/looks-right/releases) e non sovrascrivono mai Stable.
+
 ## 2. Installazione per piattaforma
 
 ### Gemini (browser e mobile)
@@ -20,15 +22,15 @@ Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei fil
 2. Apri [gemini.google.com](https://gemini.google.com/) nel browser con lo stesso account usato sull’app mobile.
 3. Apri **Menu → Personalizza (Customize) → Skills**. Se esiste già una vecchia copia di `looks-right`, eliminala e ricarica la pagina.
 4. Scegli **Crea → Carica (Upload)**, seleziona lo ZIP, controlla che il nome sia `looks-right` e salva.
-5. In una nuova chat digita **`@`** e seleziona il chip **`looks-right`** *(Gemini ha sostituito `/` con `@` per skill e connettori)*.
+5. In una nuova chat digita **`@`** e seleziona la voce **`looks-right`** dal menu *(Gemini ha sostituito `/` con `@` per skill e connettori)*.
 
-> **Bug noto di Gemini (`Share skill` → `No files found`):** non cliccare su *Share skill*, perché sposta il pacchetto su Google Drive e interrompe la lettura dei file inclusi. Condividi invece il link diretto allo ZIP su GitHub. Se succede, elimina la skill, ricarica la pagina e ricaricala senza condividerla.
+> **Bug noto di Gemini (`Share skill` → `No files found`):** non cliccare su *Share skill*, perché sposta il pacchetto su Google Drive e toglie alla chat l’accesso ai file di riferimento. Condividi invece il link a [questa pagina](https://looks-right.github.io/it/) o il link diretto allo ZIP su GitHub. Se succede: elimina la skill, ricarica la pagina e importala di nuovo senza condividerla.
 
-> **Verifica delle schede prodotto in Gemini:** quando Looks Right propone 1–3 link da rinviare al termine di una ricerca, incollali nella stessa chat così il lettore URL di Gemini controlla SKU, colore, materiali e taglie (controlla sempre il prezzo live e le taglie attive nel browser o con uno screenshot).
+> **Verifica delle schede prodotto in Gemini:** quando Looks Right propone 1–3 link da rinviare al termine di una ricerca, incollali nella stessa chat così il lettore URL di Gemini controlla SKU, colore, materiali e taglie (controlla sempre il prezzo attuale e le taglie attive nel browser o con uno screenshot).
 
 ### Chat standard (Gems, Custom GPTs, Claude/ChatGPT Projects, Open WebUI)
 1. Decomprimi [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip).
-2. Copia il corpo di `SKILL.md` (sotto `---`) in **Istruzioni / System Prompt**.
+2. Copia il testo di `SKILL.md` (sotto `---`) in **Istruzioni / System Prompt**.
 3. Carica i 9 file `01-fit-and-materials.md` … `09-forwarding-east-caucasus.md` in **Conoscenza / File**.
 
 ### CLI e agenti (Codex, Cursor, Claude Code, Antigravity, Gemini CLI)
@@ -41,5 +43,8 @@ Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei fil
 - **Claude:** attiva `+ → Web search`, **Google Drive** in **Connectors** e **Code execution** nelle impostazioni.
 - **ChatGPT:** collega **Google Drive** in **Impostazioni → Apps & Connectors** e attiva **Memory** se utile.
 
-## 4. Verifica rapida
-In una nuova chat senza usare il web, seleziona la skill e chiedi la versione in `SKILL.md` e il primo ID dati in `online-leads`. Risposta attesa: **`1.0.0`** e **`US-006`**.
+## 4. Primo messaggio e verifica rapida
+
+> Da dove iniziamo? Mostrami in cosa puoi aiutarmi.
+
+Per verificare che i file di riferimento siano leggibili, seleziona la skill in una nuova chat senza ricerca web e chiedi la versione in `SKILL.md` e il primo ID dati in `online-leads`. Risposta attesa: **`1.0.0`** e **`US-006`**.
