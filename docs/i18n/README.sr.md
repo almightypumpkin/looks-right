@@ -1,3 +1,5 @@
+<p><img src="../../site/assets/mark.svg" width="48" height="48" alt="Looks Right" /></p>
+
 # Looks Right
 
 **Pronađi odeću i obuću koju ćeš zaista nositi.**
@@ -6,7 +8,7 @@
 
 Looks Right je AI skill za pametan izbor odeće i obuće. Kreni od omiljenih farmerki, fotografija garderobera ili nekoliko linkova iz prodavnica. Dobijaš precizan savet za veličinu, kombinacije od stvari koje već imaš ili realno poređenje ukupne cene sa dostavom, carinom i povratom.
 
-[Instalacija (Srpski)](INSTALL.sr.md) · [Verzija 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Sva izdanja i bete](https://github.com/almightypumpkin/looks-right/releases) · [Licenca (Apache-2.0)](../../LICENSE) · [Bezbednost](../../SECURITY.md)
+[Sajt projekta](https://almightypumpkin.github.io/looks-right/) · [Instalacija (Srpski)](INSTALL.sr.md) · [Verzija 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Sva izdanja i bete](https://github.com/almightypumpkin/looks-right/releases) · [Licenca (Apache-2.0)](../../LICENSE) · [Bezbednost](../../SECURITY.md)
 
 ## Brzi početak
 

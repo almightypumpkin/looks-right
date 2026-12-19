@@ -1,3 +1,5 @@
+<p><img src="../../site/assets/mark.svg" width="48" height="48" alt="Looks Right" /></p>
+
 # Looks Right
 
 **Trova vestiti e scarpe che indosserai davvero.**
@@ -6,7 +8,7 @@
 
 Looks Right è una skill AI per scegliere abbigliamento e calzature con metodo. Parti da un paio di jeans che ti sta bene, dalle foto del guardaroba o da alcuni link di negozi. Ottieni consigli sulle taglie, outfit con i capi che già possiedi o un confronto chiaro del costo totale con spedizione, dazi e resi.
 
-[Installazione (Italiano)](INSTALL.it.md) · [Versione 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Tutte le release e beta](https://github.com/almightypumpkin/looks-right/releases) · [Licenza (Apache-2.0)](../../LICENSE) · [Sicurezza](../../SECURITY.md)
+[Sito web](https://almightypumpkin.github.io/looks-right/) · [Installazione (Italiano)](INSTALL.it.md) · [Versione 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Tutte le release e beta](https://github.com/almightypumpkin/looks-right/releases) · [Licenza (Apache-2.0)](../../LICENSE) · [Sicurezza](../../SECURITY.md)
 
 ## Per iniziare
 
