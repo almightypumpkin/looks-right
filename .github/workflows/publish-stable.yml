@@ -21,6 +21,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Verify Apache-2.0, marketplace manifest and skill hygiene
+        env:
+          IS_PRERELEASE: ${{ github.event_name == 'release' && github.event.release.prerelease }}
         shell: python3 {0}
         run: |
           import json, os, re, sys
@@ -44,8 +46,13 @@ jobs:
           parts = skill.split('---', 2)
           assert len(parts) >= 3, 'SKILL.md missing YAML frontmatter'
           fm = parts[1]
-          vm = re.search(r'^\s*version:\s*"?([0-9]+\.[0-9]+\.[0-9]+)"?\s*$', fm, re.M)
-          assert vm, 'Stable main branch must carry a non-prerelease major.minor.patch version'
+          is_prerelease = os.environ.get('IS_PRERELEASE') == 'true'
+          if is_prerelease:
+              vm = re.search(r'^\s*version:\s*"?([0-9]+\.[0-9]+\.[0-9]+-beta\.[0-9]+)"?\s*$', fm, re.M)
+              assert vm, 'Beta pre-release must carry a major.minor.patch-beta.N version'
+          else:
+              vm = re.search(r'^\s*version:\s*"?([0-9]+\.[0-9]+\.[0-9]+)"?\s*$', fm, re.M)
+              assert vm, 'Stable main branch must carry a non-prerelease major.minor.patch version'
           ver = vm.group(1)
 
           readme = open('skills/looks-right/references/README.md', encoding='utf-8').read()
