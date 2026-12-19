@@ -1,6 +1,52 @@
-/* Looks Right — Minimal progressive enhancement for tabs and copy buttons. */
+/* Looks Right — Minimal progressive enhancement for example tiles, install tabs, and copy buttons. */
 (function () {
   "use strict";
+
+  function initExampleDrawer() {
+    var drawer = document.getElementById("example-drawer");
+    if (!drawer) return;
+
+    var triggers = Array.prototype.slice.call(document.querySelectorAll("[data-drawer-target]"));
+    var panels = Array.prototype.slice.call(drawer.querySelectorAll(".drawer-panel"));
+    var closeButtons = Array.prototype.slice.call(drawer.querySelectorAll("[data-drawer-close]"));
+
+    function closeAll() {
+      drawer.hidden = true;
+      triggers.forEach(function (btn) {
+        btn.setAttribute("aria-expanded", "false");
+      });
+      panels.forEach(function (panel) {
+        panel.hidden = true;
+      });
+    }
+
+    function openTarget(trigger) {
+      var targetId = trigger.getAttribute("data-drawer-target");
+      var wasOpen = trigger.getAttribute("aria-expanded") === "true";
+      if (wasOpen) {
+        closeAll();
+        return;
+      }
+
+      triggers.forEach(function (btn) {
+        btn.setAttribute("aria-expanded", btn === trigger ? "true" : "false");
+      });
+      panels.forEach(function (panel) {
+        panel.hidden = panel.id !== targetId;
+      });
+      drawer.hidden = false;
+    }
+
+    triggers.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        openTarget(btn);
+      });
+    });
+
+    closeButtons.forEach(function (btn) {
+      btn.addEventListener("click", closeAll);
+    });
+  }
 
   function initTabs(group) {
     var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
@@ -84,24 +130,23 @@
         copyText(text)
           .then(function () {
             btn.textContent = "Copied";
-            btn.classList.add("is-copied");
             if (timer) window.clearTimeout(timer);
             timer = window.setTimeout(function () {
               btn.textContent = originalLabel;
-              btn.classList.remove("is-copied");
-            }, 1800);
+            }, 1600);
           })
           .catch(function () {
             btn.textContent = "Select & copy";
             if (timer) window.clearTimeout(timer);
             timer = window.setTimeout(function () {
               btn.textContent = originalLabel;
-            }, 1800);
+            }, 1600);
           });
       });
     });
   }
 
+  initExampleDrawer();
   document.querySelectorAll("[data-tabs]").forEach(initTabs);
   initCopyButtons();
 })();
