@@ -1,0 +1,141 @@
+name: Monthly Data Freshness Audit
+
+on:
+  schedule:
+    # 1st of every month at 06:00 UTC
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+    inputs:
+      market:
+        description: 'Optional 2-letter market filter (e.g. UA, RS, DE); blank = all'
+        required: false
+        default: ''
+      probe_urls:
+        description: 'Probe live official URLs (detect 404s, redirects, bot-blocks)'
+        required: false
+        type: boolean
+        default: true
+      max_urls:
+        description: 'Max unique URLs to probe in this run'
+        required: false
+        default: '60'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit-freshness:
+    name: Self-discovering data & URL freshness audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main (always uses newest skill files, checker and policy)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Run self-discovering freshness checker
+        id: audit
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MARKET: ${{ inputs.market }}
+          INPUT_PROBE_URLS: ${{ inputs.probe_urls }}
+          INPUT_MAX_URLS: ${{ inputs.max_urls }}
+        run: |
+          ARGS=(
+            --skill-dir skills/looks-right
+            --policy data-policy.json
+            --markdown-report freshness-report.md
+            --json-out freshness-report.json
+          )
+          if [ -n "$INPUT_MARKET" ]; then
+            if [[ ! "$INPUT_MARKET" =~ ^[A-Za-z]{2}$ ]]; then
+              echo "Invalid market code: must be 2 ASCII letters" >&2
+              exit 1
+            fi
+            ARGS+=(--market "$INPUT_MARKET")
+          fi
+          MAX_URLS="${INPUT_MAX_URLS:-60}"
+          if [[ ! "$MAX_URLS" =~ ^[0-9]{1,3}$ ]]; then
+            echo "Invalid max_urls: must be 1-3 digits" >&2
+            exit 1
+          fi
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$INPUT_PROBE_URLS" = "true" ]; then
+            ARGS+=(--probe-urls --max-urls "$MAX_URLS")
+          fi
+          python3 scripts/check_data_freshness.py "${ARGS[@]}"
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r = json.load(open('freshness-report.json', encoding='utf-8'))
+          p = r.get('probe') or {}
+          needs_attention = (
+              r['total_stale_records'] > 0
+              or len(r['unclassified_files']) > 0
+              or len(r['parse_errors']) > 0
+              or len(r.get('security_findings', [])) > 0
+              or len(p.get('dead', [])) > 0
+              or len(p.get('redirected', [])) > 0
+          )
+          print(f"needs_attention={'true' if needs_attention else 'false'}")
+          print(f"stale={r['total_stale_records']}")
+          print(f"dead={len(p.get('dead', []))}")
+          print(f"unclassified={len(r['unclassified_files'])}")
+          print(f"security={len(r.get('security_findings', []))}")
+          print(f"snapshot={r.get('data_snapshot') or 'unset'}")
+          PY
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-freshness-report
+          path: |
+            freshness-report.md
+            freshness-report.json
+          retention-days: 30
+
+      - name: Update single rolling GitHub Issue (no duplicate issue spam)
+        if: steps.audit.outputs.needs_attention == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('freshness-report.md', 'utf8');
+            const label = 'data-freshness';
+            const title = 'Data Freshness Report (Automated)';
+            const { owner, repo } = context.repo;
+
+            // Ensure label exists
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: label });
+            } catch (_) {
+              await github.rest.issues.createLabel({
+                owner,
+                repo,
+                name: label,
+                color: '0e8a16',
+                description: 'Automated monthly freshness and URL audit of bundled retail/forwarding data'
+              });
+            }
+
+            const existing = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              state: 'open',
+              labels: label,
+              per_page: 5
+            });
+
+            const summary = `Audit run on ${new Date().toISOString().slice(0, 10)} (snapshot \`${process.env.SNAP}\`): stale=${process.env.STALE}, dead_urls=${process.env.DEAD}, unclassified_files=${process.env.UNCLASS}, security_findings=${process.env.SEC}.`;
+            if (existing.data.length > 0) {
+              const issue_number = existing.data[0].number;
+              await github.rest.issues.update({ owner, repo, issue_number, title, body });
+              await github.rest.issues.createComment({ owner, repo, issue_number, body: summary });
+            } else {
+              await github.rest.issues.create({ owner, repo, title, body, labels: [label] });
+            }
+        env:
+          SNAP: ${{ steps.audit.outputs.snapshot }}
+          STALE: ${{ steps.audit.outputs.stale }}
+          DEAD: ${{ steps.audit.outputs.dead }}
+          UNCLASS: ${{ steps.audit.outputs.unclassified }}
+          SEC: ${{ steps.audit.outputs.security }}

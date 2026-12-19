@@ -1,0 +1,106 @@
+name: Validate & Publish Stable Skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-skill:
+    name: Validate Stable skill & marketplace metadata
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Apache-2.0, marketplace manifest and skill hygiene
+        shell: python3 {0}
+        run: |
+          import json, os, re, sys
+
+          required = [
+              'LICENSE',
+              'NOTICE',
+              'SECURITY.md',
+              'DATA_LOG.md',
+              'data-policy.json',
+              'scripts/check_data_freshness.py',
+              '.claude-plugin/marketplace.json',
+              'skills/looks-right/SKILL.md',
+              'skills/looks-right/references/README.md',
+              'skills/looks-right/CHANGELOG.md',
+          ]
+          for path in required:
+              assert os.path.isfile(path), f'Missing required file: {path}'
+
+          skill = open('skills/looks-right/SKILL.md', encoding='utf-8').read()
+          parts = skill.split('---', 2)
+          assert len(parts) >= 3, 'SKILL.md missing YAML frontmatter'
+          fm = parts[1]
+          vm = re.search(r'^\s*version:\s*"?([0-9]+\.[0-9]+\.[0-9]+)"?\s*$', fm, re.M)
+          assert vm, 'Stable main branch must carry a non-prerelease major.minor.patch version'
+          ver = vm.group(1)
+
+          readme = open('skills/looks-right/references/README.md', encoding='utf-8').read()
+          assert f'(version {ver})' in readme, f'references/README.md version mismatch (expected {ver})'
+          cl = open('skills/looks-right/CHANGELOG.md', encoding='utf-8').read()
+          assert re.search(rf'^## {re.escape(ver)}(?=$|\s)', cl, re.M), f'CHANGELOG.md top version mismatch (expected {ver})'
+
+          mp = json.load(open('.claude-plugin/marketplace.json', encoding='utf-8'))
+          assert mp.get('version') == ver, f'marketplace.json version {mp.get("version")} != {ver}'
+          plugins = mp.get('plugins', [])
+          assert len(plugins) == 1 and plugins[0].get('version') == ver, 'marketplace.json plugin version mismatch'
+          assert './skills/looks-right' in plugins[0].get('skills', []), 'marketplace.json missing ./skills/looks-right'
+
+          email_re = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+          bad_ext = ('.py', '.sh', '.js', '.ts', '.exe', '.dll', '.so')
+          count = 0
+          for root, _, files in os.walk('skills/looks-right'):
+              for fname in files:
+                  full = os.path.join(root, fname)
+                  count += 1
+                  assert not fname.lower().endswith(bad_ext), f'Disallowed executable/script file: {full}'
+                  if fname.lower().endswith(('.md', '.csv', '.json', '.txt')):
+                      txt = open(full, encoding='utf-8').read()
+                      hits = email_re.findall(txt)
+                      assert not hits, f'Email address found in {full}: {hits[:3]}'
+
+          print(f'OK: Stable Looks Right {ver} ({count} files), marketplace.json and Apache-2.0 hygiene passed.')
+
+      - name: Data freshness drift guard (auto-discovery self-test)
+        run: python3 scripts/check_data_freshness.py --self-test --skill-dir skills/looks-right --policy data-policy.json
+
+  publish-clawhub:
+    name: Publish Stable release to ClawHub (optional)
+    needs: validate-skill
+    if: >-
+      (github.event_name == 'release' && !github.event.release.prerelease)
+      || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Publish to ClawHub when CLAWHUB_TOKEN secret is set
+        env:
+          CLAWHUB_TOKEN: ${{ secrets.CLAWHUB_TOKEN }}
+        run: |
+          if [ -z "${CLAWHUB_TOKEN:-}" ]; then
+            echo "CLAWHUB_TOKEN secret is not configured; skipping optional ClawHub publish."
+            exit 0
+          fi
+          VER=$(python3 -c "import re; s=open('skills/looks-right/SKILL.md').read().split('---',2)[1]; print(re.search(r'version:\s*\"?([0-9.]+)', s)[1])")
+          echo "Publishing looks-right@${VER} to ClawHub..."
+          npx --yes clawhub@latest publish ./skills/looks-right --slug looks-right --version "${VER}"

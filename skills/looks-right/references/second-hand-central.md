@@ -1,0 +1,22 @@
+# SECOND HAND / VINTAGE — Terazije, Čumić, Dvorana, Vračar
+
+Opt-in only. Mark every stop SECOND HAND / VINTAGE. For each give address, assortment focus, official catalog or arrivals feed if found, and whether a specific item and branch are verified. For one-off pieces check post date, sold/reserved labels, flat measurements, defects and branch, without contacting or reserving unless authorized. Check access to the actual listings. A profile alone proves no arrival.
+
+## Central walk
+Hotel Moskva → Nušićeva / Čumićevo sokače → Dečanska → MTS Dvorana / Trg Nikole Pašića. [Map](https://www.google.com/maps/dir/?api=1&origin=Hotel+Moskva+Belgrade&destination=Trg+Nikole+Pasica+7+Belgrade&waypoints=Nusiceva+4+Belgrade%7CCumicevo+sokace+Belgrade%7CDecanska+21+Belgrade&travelmode=walking).
+
+- **Samo Retro Archive — SECOND HAND / VINTAGE, Nušićeva 4**, near Čumić, not assumed to be inside it. [Map record](https://exa.ai/library/place/1h76952m1mk). No verified official catalog or arrivals feed; treat as a walk-by lead and don't promise opening or a men's assortment.
+- **Nosimse — SECOND HAND / VINTAGE, Čumićevo sokače / Belgrade Design District.** [Serbia Travel interview with owner](https://www.serbia.travel/en/stories-items/belgrade-you-can-wear/) confirms the location and mixed goods (clothes, accessories, homeware); men's apparel and an arrivals feed not verified. The passage also has local design studios; don't assume they are second-hand. For new sneakers nearby see Kicks and Heelz in the main mall-routes reference.
+- **Red Collar Vintage — SECOND HAND / VINTAGE, women's focus, Dečanska 21.** [Official website in Russian](https://redcollarvintage.rs/ru) and [Instagram linked by the site](https://www.instagram.com/red.collar.vintage/). The site shows selected bags and prices, explicitly uses some temporary photos and requests availability confirmation; not a live stock list. [Journal](https://www.journal.rs/moda/vesti/red-collar-vintage-radnje-beograd-vintage-odeca/) distinguishes it from the men's sister shop.
+- **Ogledalo Selective — SECOND HAND, Trg Nikole Pašića 7.** [Official locations](https://second-hand-ogledalo.myshopify.com/pages/contact), [catalog](https://second-hand-ogledalo.myshopify.com/), [Instagram](https://www.instagram.com/second_hand.ogledalo). The shared catalogue does not identify stock at this branch. Check Takovska 29 separately.
+- **Blue Collar Vintage — SECOND HAND / VINTAGE, men's focus, Makedonska 11.** Optional detour toward Trg Republike or Urban Shop. [Store Instagram](https://www.instagram.com/blue.collar.vintage/) names this address and workwear/denim; [BURO MEN](https://buro247.rs/buro-man/vintage-fashion-blue-collar-belgrade-serbia/) corroborates. No standalone item catalog verified.
+
+## Budget branch comparison and Vračar leads
+- Compare [Textile House Nušićeva 11 and Kralja Petra 44](https://textilehouse.rs/beograd/) for used denim, shirts and knits; keep Vintage Beograd near Palata Albanija as an unconfirmed walking detour only. Bulevar kralja Aleksandra 201 is a separate branch. Ask about delivery day and fitting room: `Kada dobijate novu robu? Imate li kabinu za probu?` Inspect collars, cuffs and seams in good light; for denim check the crotch for wear.
+- For Vračar check OPET and POLJA I VETAR. Confirm store type and current address first.
+- Additional leads only — [Textile House locator](https://textilehouse.rs/prodavnice), Zemun market, Abrakadabra, Vintage Beograd, Kilo Shop, Thriftex, Pinklla. Recheck the address for Atelje Gole. Ask for the actual new delivery day.
+- For an opted-in swap or classified listing, use public or supplied details. Never join a group or publish contact or measurement data. A listing does not establish availability.
+- Inspect in daylight. Check stains at the neck and cuffs, thinning at elbows and seat, seams inside pockets and damage hidden in folds. Add cleaning and repairs to the comparison.
+
+## Vračar continuation
+- **Kod Lakija — SECOND HAND / VINTAGE, Golsvordijeva 13** near Vukov spomenik; attach on the Tašmajdan/Vračar walk if headed that way, not to the short downtown loop. [Address and shop phone](https://webtrag.rs/firma/kod-lakija-beograd). [Business profile](https://www.instagram.com/kodlakija/) is a candidate from an index; direct view rate-limited, identity and arrivals not independently confirmed. No verified web catalog or fixed men's assortment. Link the candidate with this caveat, not as proof of a drop.

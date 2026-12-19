@@ -1,0 +1,171 @@
+# Seller address and return restrictions
+
+[Comparison guide](forwarding.md) · [Order totals](order-cost.md)
+
+Look up by exact seller name and the shipping country of the receiving warehouse. "general help" marks a site-wide help article; EU marks an EU section. Every statement stays bound to its storefront, category and check date; an absent row leaves the rule open. Show any seller restriction beside conditional totals. Never equate a PO-box ban with a forwarder ban or treat a return caveat as a refusal of direct shipping.
+
+- ABOUT YOU · Payment · DE [1] When paying by invoice, shipping and billing addresses must match; for a different shipping address, the store lists PayPal, direct debit, credit card or Sofort Überweisung.
+- Acne Studios · Payment · DE [2] / GB [3] When selecting a different delivery country, you may keep your billing address in your own country.
+- Acne Studios · Forwarder · GB [3] The store excludes freight-forwarder addresses, PO boxes and APO/FPO military addresses.
+- Anthropologie · Returns · FR [4] In the France and Rest of Europe section, the 30-day window for most items counts from purchase, shipped back to the Netherlands. Check your specific country's section.
+- ANTONIA · Address · AT [5] Storefront country must match delivery country. ANTONIA warns of automatic order cancellation on country mismatch or if the courier refuses the address (e.g. PO box).
+- ANTONIA · Returns · AT [6] ANTONIA accepts returns only from the delivery country; online request must be submitted within 14 days of confirmed delivery, and return freight is deducted from the refund.
+- Arc'teryx · Forwarder · AT, BE, CH, CZ, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [7] Forwarding-service addresses are not accepted. Verify the exact region and charges.
+- ASOS · Address · DE [8] DHL Packstation requires registration and a Postnummer.
+- ASOS · Pickup · DK [9] Even when Hjemmelevering is selected, this tariff delivers to the nearest pickup point; express availability depends on postcode.
+- ASOS · Pickup · SE [10] Even when Hemleverans is selected, this tariff delivers to the nearest pickup point; express availability depends on postcode.
+- B.D. Baggies · Liability · general help [11] In its return policy, the seller disclaims liability for misaddressing, loss, theft or transit delay by third-party services including forwarders. This is a return caveat; address acceptance at checkout must be checked separately.
+- B.D. Baggies · Returns · general help [11] Return request within 14 days with proof of purchase; ship back within 5 business days of receiving the label. Fee 10 € or 10 £ (waived for defects).
+- Baracuta · Liability · AD, AT, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MC, MT, NL, NO, PL, PT, RO, SE, SI, SK, SM, VA [12] Under Baracuta terms, the seller disclaims liability for misdelivery, loss, theft or delay when forwarded by a third party including a freight forwarder.
+- Birkenstock · Payment · DE [13] For the German storefront, both shipping and billing addresses must be in Germany. Check fees separately.
+- Blundstone · Liability · general help [14] In its return policy, the seller disclaims liability for misaddressing, loss, theft or transit delay by third-party services including forwarders. This is a return caveat; address acceptance at checkout must be checked separately.
+- Blundstone · Returns · general help [14] Italian storefront accepts return requests within 14 days of delivery; ship back within 5 business days of receiving the label. Fee 10 EUR/GBP for Italy, Spain and UK, or 15 € equivalent elsewhere (waived for defects).
+- C&A · Payment · ES [15] For an EU citizen living outside Spain, the store requires both a Spanish shipping address and a Spanish billing address.
+- C&A · Payment · HR, HU, PT, RO, SI, SK [16] EU storefront covers mainland areas of these countries only; billing and shipping countries must match. Shipping 4.95 €, free from 35 €.
+- COS · Forwarder · GB [17] A UK address is required; forwarders, Jersey, Guernsey, Isle of Man and other listed exclusions are ineligible.
+- END. · Liability · AT [18] If another recipient or delivery place is designated, END. treats recipient signature or address photo as proof of delivery and transfer of liability to the buyer.
+- END. · Liability · GB [19] When designating another recipient or agreed drop location, END. treats recipient signature or address photo as proof of delivery, transferring risk to the buyer.
+- Filson · Liability · general help [20] In its return policy, the seller disclaims liability for misaddressing, loss, theft or transit delay by third-party services including forwarders. This is a return caveat; address acceptance at checkout must be checked separately.
+- Filson · Returns · general help [20] Filson Europe accepts return requests with proof of purchase within 14 days; ship back within 5 business days of receiving the label. Fee 15 € or 15 £ (waived for defects).
+- Fred Perry · Address · AD, AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IS, IT, LI, LU, LV, MC, MT, NL, PL, PT, SE, SI, SK, SM, VA [21] Listed under European delivery; no PO boxes or parcel lockers. Actual dispatch country and import costs require verification.
+- Fred Perry · Direct shipping · GE, LT, NO, RO, CH [22] Seller help explicitly excludes this country. Re-check the current regional storefront before ordering.
+- GANNI · Payment · CH [23] / GB [24] Billing and shipping addresses must be in the same country.
+- Globetrotter · Payment · DE [25] Shipping address may differ from billing address, but both must be in the same country.
+- Gymshark · Address · AT, DE [26] Packstation parcel lockers are excluded from standard delivery.
+- ICON Brussels · Address · AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IT, LT, LU, LV, MT, NL, PL, PT, RO, SE, SI, SK [27] Per EU country list, taxes and duties are included (Cyprus: south only). Signed TNT delivery, no PO boxes; country shipping rate 12, 20 or 30 €.
+- ICON Brussels · Returns · general help [28] Returns within 14 days of receipt; store arranges free TNT pickup (original shipping non-refundable). Verify pickup availability at your address.
+- ICON Brussels · Direct shipping · GB [29] The delivery page states the store paused direct delivery to the UK. Check whether conditions have changed.
+- INTERSPORT · Payment · DE [30] For Klarna invoice orders of 200 EUR or more, shipping and billing addresses must match.
+- Jack & Jones · Address · AD, AL, AM, AT, BA, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IT, LT, LU, LV, MC, ME, MK, MT, NL, NO, PL, PT, RO, RS, SE, SI, SK [31] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Jack & Jones · Fees · GB [32] UK help states customs and import duties are included (shipping separate). Verify checkout region and actual merchant.
+- John Lewis · Address · GB [33] John Lewis may refuse delivery if it deems an address insecure (examples include shared mailrooms and PO boxes); acceptance of any specific warehouse stays at the store's discretion.
+- La Perla · Fees · general help [34] General European storefront terms promise DDP outside the EU; check exclusions at checkout for the specific order.
+- La Perla · Returns · general help [35] European storefront allows 30 days from receipt (for split deliveries of one order, counted from the last item). Free gifts must be returned with the purchase.
+- Mamalicious · Address · GB [36] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Minga London · Returns · EU [37] EU help states 30 days from delivery for eligible items; return shipping cost is deducted from the refund.
+- Name It · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [38] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- NEHERA · Liability · AT, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IS, IT, LT, LU, LV, MC, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR, UA [39] Signature at the specified address, including by a designated recipient, proves delivery and transfers liability.
+- Nike · Forwarder · BG [40] / HR [41] / RO [42] Applicable taxes and duties are included in the site checkout total. Forwarding services and PO boxes are excluded; verify address and shipping fee.
+- OBJECT · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [43] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Peek & Cloppenburg · Payment · AT [44] Austrian storefront delivers within Austria only; billing address in EEA; VAT included. Verify dispatch warehouse and shipping fee.
+- Peek & Cloppenburg · Payment · DE [45] Düsseldorf group: delivers within Germany excluding Helgoland; billing address in EEA or Switzerland; VAT included, shipping separate. Dispatch warehouse and any import fees unconfirmed.
+- Peek & Cloppenburg · Payment · NL [46] Delivers within the Netherlands only; billing address in EEA. Confirm dispatch country.
+- Peek & Cloppenburg · Payment · PL [47] For the Polish storefront, both shipping and billing addresses must be in Poland; VAT included, shipping billed separately.
+- PIECES · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [48] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- PKZ · Payment · CH, LI [49] For delivery to Switzerland and Liechtenstein, PKZ accepts billing addresses in those two countries plus Germany, Austria, Italy and France. When buying on a PKZ invoice, both addresses must match.
+- PUMA · Pickup · AT [50] / NL [51] For other EU countries, buyers may collect in person or via their own carrier: preparation up to 5 business days, collection within 20 days of order and cleared payment at Hannover, Stockholmer Allee 1. Uncollected orders are cancelled and refunded.
+- Rapha · Forwarder · CH, CY, DK, FI, MC, MT, NO, SE [52] / GB [53] Rapha excludes freight-forwarder addresses, parcel lockers and PO boxes, and disclaims liability for loss, delay or damage to such parcels.
+- Scarosso · Fees · general help [54] Outside the DDP list, the recipient pays import duties and local taxes; check your country against the list. The page also notes possible separate local-tax billing.
+- Scarosso · Forwarder · general help [55] Store help explicitly excludes freight forwarders, PO boxes and mail-holding addresses; orders to a warehouse may be refused or cancelled.
+- SELECTED · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [56] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- SportOkay.com · Returns · DE [57] For standard goods, withdrawal is 14 days after receipt by the buyer or a designated third party other than the carrier (for split orders, counted from the last item or part).
+- UNIQLO · Payment · DE [58] Billing and shipping addresses may differ, but both must be in Germany.
+- UNIQLO · Payment · FR [59] Billing and shipping addresses may differ, but both must be in France.
+- UNIQLO · Payment · GB [60] Billing and shipping addresses may differ, but both must be in the UK.
+- Urban Industry · Address · BE, DE, DK, ES, FR, IE, IT, LU, NL, PL, SE [61] The store excludes business addresses, PO boxes, parcel lockers and military addresses. Verify the address classification of your chosen warehouse.
+- Vero Moda · Address · DK [62] / GB [63] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Versace · Forwarder · AL, BA, CH, IS, NO, RS [64] VAT included; no extra taxes or duties on delivery. PO boxes and forwarder addresses are excluded.
+- Versace · Forwarder · AM, AZ, GE, MD, ME [64] Under DDU delivery, the recipient pays taxes and duties. PO boxes and forwarder addresses are excluded.
+- Versace · Forwarder · TR [64] For Turkey, DDP is listed only for orders under 150 EUR; fee coverage from 150 EUR upward is unconfirmed. PO boxes and forwarders are excluded.
+- VILA · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [65] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Weekday · Address · BE, BG, CY, CZ, EE, ES, FI, GR, HR, HU, IE, IT, LT, LV, PL, PT, RO, SI, SK [66] Use the local storefront and address. Exclusions apply to Greek islands, Åland, Livigno, Campione, Canary Islands, Ceuta and Melilla; re-check postcode.
+- Y.A.S · Address · AT, BE, CH, DE, DK, ES, FI, FR, GB, IE, IT, NL, NO, PL, SE [67] Order from the storefront matching the buyer's country; you cannot pick one country's site and ship to another. PO boxes excluded; verify forwarder acceptance separately.
+- Zalando · Assisted purchase · AT [68] The store reserves the right to reject or cancel orders placed by a third-party service on your behalf (assisted-purchase clause); warehouse address acceptance for self-purchase must be checked separately.
+- Zalando · Assisted purchase · BG [69] / FI [71] / GR [73] / HU [75] / IE [76] / NL [79] / PT [80] / RO [81] / SE [82] The store may reject or cancel orders placed via a third-party buying service. Verify warehouse-address acceptance separately.
+- Zalando · Assisted purchase · EE [70] / LT [77] / LV [78] / SI [83] The store may reject or cancel orders created by a third-party service. Verify warehouse-address acceptance separately.
+- Zalando · Assisted purchase · GB [72] Zalando may reject or cancel orders placed by a third-party buying service on the shopper's behalf. This clause covers assisted purchase; forwarding of self-purchased items must be checked separately.
+- Zalando · Assisted purchase · HR [74] Zalando may refuse or cancel orders created by a third-party service (order-placement clause); warehouse-address acceptance is not separately confirmed.
+- Zalando · Returns · GB [72] For withdrawal notices, the store counts 14 days from receipt of the last item by the buyer or a designated third party (excluding the carrier). Check what legal role the warehouse played.
+- Zimmermann · Forwarder · AL, AM, AZ, BA, CH, GE, IS, LI, MD, ME, MK, NO, RS [84] / EU [85] / GB [86] The store excludes freight-forwarder addresses, parcel lockers and PO boxes; orders to such addresses may be cancelled.
+- Zoo Fashions · Payment · EU [87] On a first purchase, the store may require delivery to the credit card's billing address. Confirm whether an alternate shipping address is allowed.
+
+## Sources
+
+Each number links a fact to its exact page, check timestamp and verification method.
+- [1] 2026-12-17T09:31:46+01:00 · web.run · https://www.aboutyou.de/h/versand-lieferung-/q-360014814339
+- [2] 2026-12-17T09:33:12+01:00 · web.run · https://www.acnestudios.com/de/en/client-services/pickup-in-store.html
+- [3] 2026-12-17T09:32:58+01:00 · web.run · https://www.acnestudios.com/uk/en/client-services/pickup-in-store.html
+- [4] 2026-12-17T09:18:22+01:00 · web.run · https://www.anthropologie.com/en-gb/help/returns-exchanges
+- [5] 2026-12-17T09:33:20+01:00 · web.run · https://www.antonia.it/en-eu/pages/conditions-of-sale
+- [6] 2026-12-17T09:33:51+01:00 · web.run · https://www.antonia.it/en-eu/pages/return-policy
+- [7] 2026-12-15T17:14:10+01:00 · official text · https://arcteryx.com/de/en/help/shipping
+- [8] 2026-12-17T10:08:59+01:00 · official text · https://www.asos.com/de/kundenservice/lieferungsinformationen/wie-funktionieren-lieferungen-mit-asos-in-deutschland/
+- [9] 2026-12-17T10:10:07+01:00 · official text · https://www.asos.com/dk/kundeservice/levering-og-forsendelse/hvordan-fungerer-leveringer-med-asos-i-danmark/
+- [10] 2026-12-17T10:10:05+01:00 · official text · https://www.asos.com/se/kundservice/leveransinformation/hur-fungerar-asos-leveranser-i-sverige/
+- [11] 2026-12-17T09:21:21+01:00 · web.run · https://www.bdbaggies.com/en/pages/returns
+- [12] 2026-12-17T09:36:19+01:00 · web.run · https://www.baracuta.com/pages/shipping
+- [13] 2026-12-16T21:11:39+01:00 · HTML text · https://www.birkenstock.com/de/versand/customer-service-shipping/
+- [14] 2026-12-17T09:21:24+01:00 · web.run · https://www.blundstone.it/en/policies/refund-policy
+- [15] 2026-12-17T10:24:25+01:00 · official text · https://www.c-and-a.com/es/es/shop/service/entrega
+- [16] 2026-12-17T09:09:32+01:00 · official text · https://www.c-and-a.com/eu/en/shop/service/faq/delivery
+- [17] 2026-12-15T17:11:42+01:00 · official text · https://www.cos.com/en-gb/customer-service/terms-and-conditions
+- [18] 2026-12-17T09:34:36+01:00 · web.run · https://www.endclothing.com/en-eu/policies/terms-of-service
+- [19] 2026-12-17T09:34:18+01:00 · web.run · https://www.endclothing.com/policies/terms-of-service
+- [20] 2026-12-17T09:16:28+01:00 · web.run · https://www.filson.eu/pages/returns
+- [21] 2026-12-17T09:13:40+01:00 · official text · https://support.fredperry.com/en-GB/what-are-my-delivery-options-in-europe-9471538
+- [22] 2026-12-17T09:13:42+01:00 · web.run · https://support.fredperry.com/en-GB/do-you-deliver-outside-europe-9471543
+- [23] 2026-12-17T09:36:21+01:00 · web.run · https://www.ganni.com/en-ch/help-and-information/faq.html
+- [24] 2026-12-17T09:35:26+01:00 · web.run · https://www.ganni.com/en-gb/help-and-information/faq.html
+- [25] 2026-12-17T09:31:47+01:00 · web.run · https://support.globetrotter.de/hc/de/articles/360019913619--abweichende-Lieferanschrift
+- [26] 2026-12-17T09:35:23+01:00 · web.run · https://support.gymshark.com/en/articles/11136898-delivery-information
+- [27] 2026-12-17T08:58:42+01:00 · official text · https://www.icon-shop.be/pages/delivery
+- [28] 2026-12-17T09:16:19+01:00 · web.run · https://www.icon-shop.be/pages/exchange-returns
+- [29] 2026-12-17T08:58:42+01:00 · web.run · https://www.icon-shop.be/pages/delivery
+- [30] 2026-12-17T09:31:49+01:00 · web.run · https://www.intersport.de/b/agb
+- [31] 2026-12-17T09:12:08+01:00 · official text · https://support.jackjones.com/hc/en-gb/articles/10463487170065-Where-do-you-deliver-to
+- [32] 2026-12-17T09:13:38+01:00 · web.run · https://support.jackjones.com/hc/en-gb/articles/10464057658385-Will-I-have-to-pay-any-customs-or-import-charges
+- [33] 2026-12-17T09:33:04+01:00 · web.run · https://www.johnlewis.com/customer-services/delivery-information/restrictions
+- [34] 2026-12-17T09:20:41+01:00 · web.run · https://www.laperla.com/en-eu/pages/terms-conditions
+- [35] 2026-12-17T09:20:40+01:00 · web.run · https://www.laperla.com/en-eu/pages/returns
+- [36] 2026-12-17T09:16:15+01:00 · official text · https://support.mamalicious.com/hc/en-gb/articles/10463578849297-Where-do-you-deliver-to
+- [37] 2026-12-17T09:20:46+01:00 · web.run · https://help-eu.mingalondon.com/en-GB/returns-rates-3233759
+- [38] 2026-12-17T09:14:41+01:00 · official text · https://support.nameit.com/hc/en-pl/articles/10463614960913-Where-do-you-deliver-to
+- [39] 2026-12-17T08:58:40+01:00 · official text · https://nehera.com/pages/shipping-delivery
+- [40] 2026-12-16T21:17:00+01:00 · browser · https://www.nike.com/bg/help/a/shipping-delivery/app
+- [41] 2026-12-16T21:16:03+01:00 · browser · https://www.nike.com/hr/help/a/shipping-delivery/app
+- [42] 2026-12-16T21:16:53+01:00 · browser · https://www.nike.com/ro/help/a/shipping-delivery/app
+- [43] 2026-12-17T09:14:48+01:00 · official text · https://support.objectci.com/hc/en-de/articles/33875628340753-Where-do-you-deliver-to
+- [44] 2026-12-15T17:07:07+01:00 · official text · https://www.peek-cloppenburg.at/de/agb
+- [45] 2026-12-15T17:07:04+01:00 · official text · https://www.peek-cloppenburg.de/de/agb
+- [46] 2026-12-15T17:09:37+01:00 · official text · https://www.peek-cloppenburg.nl/nl/algemene-voorwaarden
+- [47] 2026-12-15T17:08:29+01:00 · official text · https://www.peek-cloppenburg.pl/pl/regulamin
+- [48] 2026-12-17T09:14:34+01:00 · official text · https://support.pieces.com/hc/en-no/articles/33875692617361-Where-do-you-deliver-to
+- [49] 2026-12-17T09:31:46+01:00 · web.run · https://www.pkz.ch/de/lieferung
+- [50] 2026-12-17T10:24:09+01:00 · official text · https://eu.puma.com/at/de/help/delivery
+- [51] 2026-12-17T10:17:09+01:00 · official text · https://eu.puma.com/nl/en/help/delivery
+- [52] 2026-12-17T09:36:30+01:00 · web.run · https://www.rapha.cc/no/en/help/articles/50-european-shipping-options
+- [53] 2026-12-17T09:36:15+01:00 · web.run · https://www.rapha.cc/eu/en/help/articles/6-uk-shipping-options
+- [54] 2026-12-17T08:58:31+01:00 · web.run · https://support.scarosso.com/hc/en-us/articles/360025554414-Do-I-have-to-pay-taxes-and-duties
+- [55] 2026-12-17T09:21:14+01:00 · web.run · https://support.scarosso.com/hc/en-us/articles/360024334934-Do-you-deliver-to-post-office-boxes-or-use-freight-forwarders
+- [56] 2026-12-17T09:14:45+01:00 · official text · https://support.selected.com/hc/en-dk/articles/33875682753681-Where-do-you-deliver-to
+- [57] 2026-12-17T09:33:21+01:00 · web.run · https://www.sportokay.com/de_de/agb
+- [58] 2026-12-17T09:37:48+01:00 · web.run · https://faq-de.uniqlo.com/articles/de/Knowledge/Kann-ich-eine-von-meiner-Lieferadresse-abweichende-Rechnungsadresse-haben
+- [59] 2026-12-17T09:37:38+01:00 · web.run · https://faq-fr.uniqlo.com/articles/fr/Knowledge/Puis-je-avoir-une-adresse-de-facturation-diff%C3%A9rente-de-mon-adresse-de-livraison-FR
+- [60] 2026-12-17T09:37:37+01:00 · web.run · https://faq-uk.uniqlo.com/articles/en_US/Knowledge/Can-I-have-a-different-billing-address-to-my-delivery-address
+- [61] 2026-12-17T08:56:32+01:00 · official text · https://www.urbanindustry.co.uk/pages/european-shipping
+- [62] 2026-12-17T09:14:31+01:00 · official text · https://support.veromoda.com/hc/en-dk/articles/10463684864017-Where-do-you-deliver-to
+- [63] 2026-12-17T09:16:14+01:00 · official text · https://support.veromoda.com/hc/en-gb/articles/10463684864017-Where-do-you-deliver-to
+- [64] 2026-12-15T12:39:32+01:00 · official text · https://www.versace.com/row/en/client-service/order-and-shipping.html?service=true
+- [65] 2026-12-17T09:14:37+01:00 · official text · https://support.vila.com/hc/en-gb/articles/33875692592017-Where-do-you-deliver-to
+- [66] 2026-12-17T09:08:40+01:00 · official text · https://www.weekday.com/en-eu/customer-service/delivery-methods/
+- [67] 2026-12-17T09:14:51+01:00 · official text · https://support.y-a-s.com/hc/en-gb/articles/33875646054801-Where-do-you-deliver-to
+- [68] 2026-12-17T09:34:53+01:00 · web.run · https://www.zalando.at/zalando-terms
+- [69] 2026-12-17T10:10:07+01:00 · official text · https://www.zalando.bg/zalando-terms
+- [70] 2026-12-17T10:10:09+01:00 · official text · https://www.zalando.ee/zalando-terms
+- [71] 2026-12-17T10:10:11+01:00 · official text · https://www.zalando.fi/zalando-terms
+- [72] 2026-12-17T09:34:04+01:00 · web.run · https://www.zalando.co.uk/zalando-terms/
+- [73] 2026-12-17T10:10:13+01:00 · official text · https://www.zalando.gr/zalando-terms
+- [74] 2026-12-17T09:34:53+01:00 · web.run · https://www.zalando.hr/zalando-terms
+- [75] 2026-12-17T10:10:16+01:00 · official text · https://www.zalando.hu/zalando-terms
+- [76] 2026-12-17T10:10:18+01:00 · official text · https://www.zalando.ie/zalando-terms
+- [77] 2026-12-17T10:10:20+01:00 · official text · https://www.zalando.lt/zalando-terms
+- [78] 2026-12-17T10:10:23+01:00 · official text · https://www.zalando.lv/zalando-terms
+- [79] 2026-12-17T10:10:29+01:00 · official text · https://www.zalando.nl/zalando-terms
+- [80] 2026-12-17T10:10:31+01:00 · official text · https://www.zalando.pt/zalando-terms
+- [81] 2026-12-17T10:10:33+01:00 · official text · https://www.zalando.ro/zalando-terms
+- [82] 2026-12-17T10:10:34+01:00 · official text · https://www.zalando.se/zalando-terms
+- [83] 2026-12-17T10:10:36+01:00 · official text · https://www.zalando.si/zalando-terms
+- [84] 2026-12-17T09:33:08+01:00 · web.run · https://www.zimmermann.com/en-ch/faq
+- [85] 2026-12-17T09:33:07+01:00 · web.run · https://www.zimmermann.com/en-eu/shipping
+- [86] 2026-12-17T09:32:56+01:00 · web.run · https://www.zimmermann.com/uk/shipping
+- [87] 2026-12-17T09:32:08+01:00 · web.run · https://www.zoofashions.com/pages/terms-conditions

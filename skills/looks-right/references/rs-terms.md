@@ -1,0 +1,11 @@
+# Serbia · RS only
+
+Recheck current primary sources before applying any dated rule to a transaction.
+
+## Comparisons
+**Real discount (Serbia).** Since 1 May 2026 (amendments to the Law on Trade, Sl. glasnik RS 35/2026) the previous price shown for a discount must be the lowest price in the 30 days before the sale, or in at least 15 days for products on sale for less time; sales of up to three days may show only a percentage on that base; the rule covers online sales ([Paragraf, 2026-11-13](https://www.paragraf.rs/dnevne-vesti/161126/161126-vest4.html)). Read `Najniža cena u prethodnih 30 dana` on the card and compute the discount from it. If the struck-through price is higher, say the advertised discount is inflated and show the real one; if the card shows no such figure, the real discount is unknown. This is a reading of the card, not legal advice.
+
+## Returns
+Serbia's 2026 Consumer Protection Act, Official Gazette 35/2026, [adopted text in Parliament](https://www.parlament.gov.rs/upload/archive/files/lat/pdf/zakoni/14_saziv/1317-26-lat..pdf), arts. 29–30, generally gives 14 days for notice of withdrawal from a qualifying distance/off-premises contract, for goods generally from receipt (check split deliveries and disclosure rules). Article 36 generally sets a separate return deadline of 14 days from sending notice and addresses direct return costs; arts. 35–37 address refunds, costs and exceptions. Check the applicable text, transitional provisions and exceptions, including made-to-specification goods and relevant unsealed hygiene items. Do not combine the notice, shipping and refund clocks or treat shop policy as shortening statutory rights.
+
+Record shop policy by `seller | purchase channel | deadline and trigger | return method and fee | exchange or refund | exclusions | official source | checked date`. Example sources, not universal rules: [Zara RS](https://www.zara.com/rs/sr/help-center/HowToReturn) lists separate triggers for online and in-store returns and channel-specific methods; [Reserved RS](https://www.reserved.com/rs/sr/help-returns) describes online returns and excludes outlet shops from its shop-return method. Read the live page and receipt/order details for the exact case, and mark an unverified channel unknown. No filing, contact or return initiation without permission.

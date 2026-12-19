@@ -1,0 +1,10 @@
+# Looks Right · Changelog
+
+Public Stable releases use `major.minor.patch` (starting with `1.0.0`); Beta pre-releases use `major.minor.patch-beta.N`. Data-only store, delivery and forwarding refreshes are tracked separately in `SKILL.md` (`metadata.data_snapshot`) and the repository data refresh log.
+
+## 1.0.0 — 2026-12-19
+- **Initial clean public release (`Apache-2.0`):** English-first internal knowledge base with full multilingual shopper output across any language and city, lazy file loading (`SKILL.md` under 8 KB) and compact 1-turn interactive / shorthand clarifying choices.
+- **Fit, fabric, construction & styling:** garment and body measurement comparisons, favourite-garment measuring, proportion and colour-optics checks, tailoring alteration limits, 18 material categories (durable outerwear, leather, knitwear, suiting, active layers, footwear construction and care, handbags and kids technical gear) plus shopper-led aesthetics (respects stated style while defaulting to calm durable basics only when unstated).
+- **Wardrobe & try-on workflows:** uncaptioned photo cataloguing, wardrobe audits, outfit building, wear-cost value math, direct virtual try-on from store screenshots and consistent multi-look comparison boards.
+- **Multi-market retail, delivery & forwarding coverage (snapshot `2026-12-19`):** European physical retail chains (48 markets) and online storefronts (49 markets, 281 sellers, 4,228 routes), deep regional guides for Ukraine (`UA` domestic retail + 5 US/UK/EU forwarders), Serbia and the Adriatic (`RS`, `BA`, `HR`, `ME`), 25 destination forwarding guides, and audience-tagged global leads (`US`, `JP`, `CA`, `CN` across womenswear, menswear, unisex, streetwear, handbags, sneakers and kids).
+- **Cross-platform builds & safety:** ships both the full standard ZIP (Claude, ChatGPT Skills, Codex, Antigravity, Gemini CLI, Hermes) and the 10-file pure-Markdown Gemini & Chat ZIP (with two-step boomerang card verification for search-only chats), backed by automated prompt-injection, invisible-Unicode and data-freshness guardrails.

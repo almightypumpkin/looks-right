@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "default_max_age_days": 120,
+  "stale_warning_ratio": 0.8,
+  "rules": [
+    {
+      "name": "forwarding-guides",
+      "glob": "references/forwarding-*.md",
+      "max_age_days": 60,
+      "cadence": "monthly",
+      "priority_weight": 1,
+      "priority_markets": ["UA", "RS", "GE", "AM", "MD", "TR"],
+      "notes": "Forwarder rates, hub fees, customs thresholds and seller address blocks drift fastest."
+    },
+    {
+      "name": "europe-online-delivery",
+      "glob": "europe-online.csv",
+      "max_age_days": 90,
+      "cadence": "quarterly",
+      "priority_weight": 2,
+      "notes": "Online storefronts and delivery/return policy records."
+    },
+    {
+      "name": "europe-online-sources",
+      "glob": "europe-sources.csv",
+      "max_age_days": 90,
+      "cadence": "quarterly",
+      "priority_weight": 4,
+      "notes": "Dated official source URLs and verification timestamps."
+    },
+    {
+      "name": "global-online-evidence",
+      "glob": "online-evidence.csv",
+      "max_age_days": 90,
+      "cadence": "quarterly",
+      "priority_weight": 2,
+      "notes": "US/JP/CA/CN and exporter delivery, customs and suspension observations."
+    },
+    {
+      "name": "serbia-local-stores",
+      "glob": "shopping-stores-runtime.csv",
+      "max_age_days": 90,
+      "cadence": "seasonal",
+      "priority_weight": 2,
+      "notes": "Belgrade/RS local shop directory; re-audit before winter (Dec) and summer (Jun) sales."
+    },
+    {
+      "name": "serbia-brand-map",
+      "glob": "brand-retailer-map.csv",
+      "max_age_days": 90,
+      "cadence": "seasonal",
+      "priority_weight": 3,
+      "notes": "Brand-to-Serbian-channel mapping."
+    },
+    {
+      "name": "serbia-observations",
+      "glob": "retail-observations.csv",
+      "max_age_days": 90,
+      "cadence": "seasonal",
+      "priority_weight": 2,
+      "notes": "Store return windows, widgets, call centers and access behaviour."
+    },
+    {
+      "name": "local-market-guides",
+      "glob": "references/*-search.md",
+      "max_age_days": 120,
+      "cadence": "quarterly",
+      "priority_weight": 2,
+      "notes": "Country search, customs and local retailer guides (ukraine, serbian, adriatic, future markets)."
+    },
+    {
+      "name": "local-city-and-sale-guides",
+      "glob": "references/{belfast,mall-routes,novi-sad,rs-terms,serbian-sale-calendar,local-designers,second-hand-central,public-source-leads}.md",
+      "max_age_days": 120,
+      "cadence": "seasonal",
+      "priority_weight": 3,
+      "notes": "Local city routes, RS terms/sales calendar, designers, second-hand and repair leads."
+    },
+    {
+      "name": "rs-catalog-recipes",
+      "glob": "references/{catalog-audit,catalog-cookbook}.md",
+      "max_age_days": 120,
+      "cadence": "quarterly",
+      "priority_weight": 3,
+      "notes": "Site access observations and catalog recipes."
+    },
+    {
+      "name": "protocol-example-links",
+      "glob": "references/{branch-stock,fitting-protocol,garment-measurements,order-evidence}.md",
+      "max_age_days": 180,
+      "cadence": "biannual",
+      "priority_weight": 5,
+      "notes": "Methodology guides containing dated illustrative official examples."
+    },
+    {
+      "name": "europe-physical-chains",
+      "glob": "europe-chains.csv",
+      "max_age_days": 180,
+      "cadence": "biannual",
+      "priority_weight": 5,
+      "notes": "Physical retail chain presence across 48 markets."
+    },
+    {
+      "name": "europe-cities",
+      "glob": "europe-cities.csv",
+      "max_age_days": 180,
+      "cadence": "biannual",
+      "priority_weight": 5,
+      "notes": "City/town retail branch counts and source references."
+    },
+    {
+      "name": "global-online-leads",
+      "glob": "online-leads.csv",
+      "max_age_days": 180,
+      "cadence": "biannual",
+      "priority_weight": 4,
+      "notes": "International brand/storefront discovery leads."
+    }
+  ],
+  "ignore_globs": [
+    "SKILL.md",
+    "CHANGELOG.md",
+    "references/README.md",
+    "references/seller-names.md"
+  ],
+  "probe": {
+    "timeout_seconds": 12,
+    "per_host_delay_seconds": 1.0,
+    "max_urls_default": 60,
+    "max_urls_per_host": 2,
+    "bot_block_statuses": [401, 403, 429, 503],
+    "dead_statuses": [404, 410]
+  }
+}
