@@ -8,7 +8,7 @@
 
 Looks Right ist ein KI-Skill für Kleidung, Schuhe, Passform und Garderobe. Starte mit einer Lieblingsjeans, Fotos aus deinem Kleiderschrank oder ein paar Produktlinks. Du bekommst eine fundierte Größenempfehlung, kombinierbare Outfits aus deinen vorhandenen Teilen oder einen ehrlichen Gesamtpreis-Vergleich inklusive Versand, Zoll und Rücksendung.
 
-[Website](https://almightypumpkin.github.io/looks-right/) · [Installation (Deutsch)](INSTALL.de.md) · [Release 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Alle Releases & Betas](https://github.com/almightypumpkin/looks-right/releases) · [Lizenz (Apache-2.0)](../../LICENSE) · [Sicherheit](../../SECURITY.md)
+[Website](https://looks-right.github.io/) · [Installation (Deutsch)](INSTALL.de.md) · [Release 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Alle Releases & Betas](https://github.com/almightypumpkin/looks-right/releases) · [Lizenz (Apache-2.0)](../../LICENSE) · [Sicherheit](../../SECURITY.md)
 
 ## Schnellstart
 

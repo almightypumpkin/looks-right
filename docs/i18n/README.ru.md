@@ -8,7 +8,7 @@
 
 Looks Right — AI-навык для осознанного подбора одежды и обуви. Начните с любимых джинсов, фотографий гардероба или нескольких ссылок на товары. Получите точный подбор размера, готовые комплекты из ваших вещей или честное сравнение итоговой цены с доставкой, таможней и возвратом.
 
-[Сайт и примеры](https://almightypumpkin.github.io/looks-right/) · [Установка (Русский)](INSTALL.ru.md) · [Релиз 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Все релизы и беты](https://github.com/almightypumpkin/looks-right/releases) · [Лицензия (Apache-2.0)](../../LICENSE) · [Безопасность](../../SECURITY.md)
+[Сайт и примеры](https://looks-right.github.io/) · [Установка (Русский)](INSTALL.ru.md) · [Релиз 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Все релизы и беты](https://github.com/almightypumpkin/looks-right/releases) · [Лицензия (Apache-2.0)](../../LICENSE) · [Безопасность](../../SECURITY.md)
 
 ## Быстрый старт
 
