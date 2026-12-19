@@ -20,6 +20,9 @@
 !/.github/workflows/
 !/.github/workflows/publish-stable.yml
 !/.github/workflows/data-freshness.yml
+!/.github/workflows/pages.yml
+!/site/
+!/site/**
 !/scripts/
 !/scripts/check_data_freshness.py
 !/docs/
