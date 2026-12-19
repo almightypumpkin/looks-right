@@ -1,4 +1,4 @@
-# Looks Right (version 1.0.0)
+# Looks Right (version 1.0.1)
 Start at `SKILL.md`. Load only the references needed for the current request. See `CHANGELOG.md` for changes. Public Stable releases use `major.minor.patch` (starting with `1.0.0`); Beta pre-releases use `major.minor.patch-beta.N`.
 - Choose the market in [markets.md](markets.md) before using local data. Use [materials.md](materials.md) and [fabric guide](fabric-rules.md) for 18 categories, [brand candidates](brand-anchors.md) for discovery and [benchmarks](trusted-sources-memory.md) for dated UK/EU budgets and quality checks. Use resale only by request.
 - Start with `markets.md` for shopping geography and `rs-terms.md` for Serbian discounts and returns. See `novi-sad.md` for a visit to Novi Sad and `belfast.md` for Belfast and NI delivery. The three legacy CSV schemas below describe the Serbian snapshot and Belgrade area only. A foreign site named there retains its original scope.

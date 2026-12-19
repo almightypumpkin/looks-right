@@ -6,14 +6,14 @@
 
 ## 1. Scegli il pacchetto
 
-| App | Versione 1.0.0 | Link stabile permanente | Contenuto |
+| App | Versione 1.0.1 | Link stabile permanente | Contenuto |
 |---|---|---|---|
-| Gemini (web/mobile) e chat standard (Gems, Custom GPTs, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 file Markdown piatti senza CSV (`SKILL.md` + `01`–`09`, incluse spedizioni UE/UK) |
-| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Cartella `looks-right/` con tutti gli 84 file (guide, 9 CSV, regole browser) |
+| Gemini (web/mobile) e chat standard (Gems, Custom GPTs, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 file Markdown piatti senza CSV (`SKILL.md` + `01`–`09`, incluse spedizioni UE/UK) |
+| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Cartella `looks-right/` con tutti gli 84 file (guide, 9 CSV, regole browser) |
 
-Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei file qui sopra. [Checksum SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
+Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei file qui sopra. [Checksum SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/SHA256SUMS.txt)
 
-**Canali di rilascio:** le versioni stabili (`1.0.0`, **Latest**) alimentano sempre i link permanenti qui sopra. Le versioni **Beta** numerate (`major.minor.patch-beta.N`, **Pre-release**) sono nella [pagina Releases](https://github.com/almightypumpkin/looks-right/releases) e non sovrascrivono mai Stable.
+**Canali di rilascio:** le versioni stabili (`1.0.1`, **Latest**) alimentano sempre i link permanenti qui sopra. Le versioni **Beta** numerate (`major.minor.patch-beta.N`, **Pre-release**) sono nella [pagina Releases](https://github.com/almightypumpkin/looks-right/releases) e non sovrascrivono mai Stable.
 
 ## 2. Installazione per piattaforma
 
@@ -47,4 +47,4 @@ Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei fil
 
 > Da dove iniziamo? Mostrami in cosa puoi aiutarmi.
 
-Per verificare che i file di riferimento siano leggibili, seleziona la skill in una nuova chat senza ricerca web e chiedi la versione in `SKILL.md` e il primo ID dati in `online-leads`. Risposta attesa: **`1.0.0`** e **`US-006`**.
+Per verificare che i file di riferimento siano leggibili, seleziona la skill in una nuova chat senza ricerca web e chiedi la versione in `SKILL.md` e il primo ID dati in `online-leads`. Risposta attesa: **`1.0.1`** e **`US-006`**.

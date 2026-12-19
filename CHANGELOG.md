@@ -2,6 +2,15 @@
 
 [Overview](README.md) · [Installation](INSTALL.md) · [Data Refresh Log](DATA_LOG.md) · [Suggest a correction](SUPPORT.md)
 
+## 1.0.1 · 20 December 2026
+
+[Stable release 1.0.1](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1) promotes `1.0.1-beta.1` after live Gemini field checks (data snapshot remains `2026-12-19`).
+
+- **Plain shopper language & zero raw internal tags (`SKILL.md`, `search-gate.md`, `order-cost.md`):** translates every status, table label, warning and coverage line into everyday wording in the shopper’s language (no raw `partial (depth)`, `verify first`, `opt-in`, `snippet screening`, `size listed`, `highly likely` or `boomerang` tags outside internal ledgers/JSON). Explains `DDP`/`DAP` in plain words on first use and avoids duplicating the coverage note at both top and bottom.
+- **Strict search-depth pause (`SKILL.md`, `search-gate.md`):** when asking the one-time **Search depth & markets** question, stops and waits before running web searches, candidate tables or link-check blocks; removes paused or holiday-closed forwarders from the channel example.
+- **Forwarder return reality & no premature DDP (`forwarding.md`, `order-cost.md`):** never ranks one forwarded store ahead of another on domestic “free return” inside the warehouse country (treats forwarded orders as high-return-friction unless cross-border returns are confirmed, prioritising verified garment measurements before paying); never labels a cross-border route `DDP` before checking the destination country.
+- **Honest local brand-sizing checks (`fitting-protocol.md`):** states upfront when an exact model is not found locally and warns that other models in the same brand/fit can still vary by 2–4 cm.
+
 ## 1.0.0 · 19 December 2026
 
 [Initial public release](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) of **Looks Right** under **Apache-2.0**, built for agentic coding/workspace tools (`npx skills add`, Claude Code, Codex, Antigravity, Gemini CLI, Hermes, ChatGPT Skills) as well as regular web/mobile chat apps (Gemini Apps, Gems, Custom GPTs, Claude/ChatGPT Projects).

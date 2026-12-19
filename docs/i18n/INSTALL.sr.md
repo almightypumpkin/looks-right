@@ -6,14 +6,14 @@
 
 ## 1. Izaberi jednu arhivu
 
-| Aplikacija | Verzija 1.0.0 | Stalni Stable link | Sadržaj |
+| Aplikacija | Verzija 1.0.1 | Stalni Stable link | Sadržaj |
 |---|---|---|---|
-| Gemini (veb/telefon) i obični četovi (Gems, Custom GPTs, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 ravnih Markdown fajlova bez CSV-a (`SKILL.md` + `01`–`09`, uključujući EU/UK dostave) |
-| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Folder `looks-right/` sa svih 84 fajla (vodiči, 9 CSV tabela, pravila za pregledač) |
+| Gemini (veb/telefon) i obični četovi (Gems, Custom GPTs, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 ravnih Markdown fajlova bez CSV-a (`SKILL.md` + `01`–`09`, uključujući EU/UK dostave) |
+| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Folder `looks-right/` sa svih 84 fajla (vodiči, 9 CSV tabela, pravila za pregledač) |
 
-Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabele iznad. [SHA-256 sume](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
+Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabele iznad. [SHA-256 sume](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/SHA256SUMS.txt)
 
-**Kanali izdanja:** stabilna izdanja (`1.0.0`, **Latest**) uvek stoje iza stalnih linkova iznad. Numerisane **Beta** verzije (`major.minor.patch-beta.N`, **Pre-release**) nalaze se na [stranici Releases](https://github.com/almightypumpkin/looks-right/releases) i nikada ne menjaju Stable linkove.
+**Kanali izdanja:** stabilna izdanja (`1.0.1`, **Latest**) uvek stoje iza stalnih linkova iznad. Numerisane **Beta** verzije (`major.minor.patch-beta.N`, **Pre-release**) nalaze se na [stranici Releases](https://github.com/almightypumpkin/looks-right/releases) i nikada ne menjaju Stable linkove.
 
 ## 2. Instalacija po aplikaciji
 
@@ -47,4 +47,4 @@ Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabe
 
 > Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.
 
-Da proveriš da li su i prateći fajlovi čitljivi, u novom četu bez veb pretrage izaberi skill i zatraži verziju iz `SKILL.md` i prvi ID iz `online-leads`. Očekivano: **`1.0.0`** i **`US-006`**.
+Da proveriš da li su i prateći fajlovi čitljivi, u novom četu bez veb pretrage izaberi skill i zatraži verziju iz `SKILL.md` i prvi ID iz `online-leads`. Očekivano: **`1.0.1`** i **`US-006`**.

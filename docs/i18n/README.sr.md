@@ -8,16 +8,16 @@
 
 Looks Right je AI skill za izbor odeće i obuće. Kreni od bilo kog komada koji ti dobro stoji, fotografija stvari iz garderobera ili nekoliko linkova iz prodavnica. Dobijaš precizan savet za veličinu, kombinacije od stvari koje već imaš ili realno poređenje ukupne cene sa dostavom, carinom i povratom.
 
-[Sajt projekta](https://looks-right.github.io/sr/) · [Instalacija (Srpski)](INSTALL.sr.md) · [Verzija 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Sva izdanja i bete](https://github.com/almightypumpkin/looks-right/releases) · [Licenca (Apache-2.0)](../../LICENSE) · [Bezbednost](../../SECURITY.md)
+[Sajt projekta](https://looks-right.github.io/sr/) · [Instalacija (Srpski)](INSTALL.sr.md) · [Verzija 1.0.1](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1) · [Sva izdanja i bete](https://github.com/almightypumpkin/looks-right/releases) · [Licenca (Apache-2.0)](../../LICENSE) · [Bezbednost](../../SECURITY.md)
 
 ## Brzi početak
 
 | Gde koristiš | Preuzimanje / instalacija | Stalni Stable link |
 |---|---|---|
-| **CLI / Agent alati** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · ili [Standardni ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **CLI / Agent alati** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · ili [Standardni ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 | **Claude Code Marketplace** | `/plugin marketplace add almightypumpkin/looks-right` → `/plugin install looks-right@looks-right` | Sinhronizuje se sa `main` |
-| **Gemini (veb/telefon) i obični četovi** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.0 za Gemini i četove](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
-| **ChatGPT Skills i Claude veb** | [Looks Right 1.0.0](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **Gemini (veb/telefon) i obični četovi** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.1 za Gemini i četove](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
+| **ChatGPT Skills i Claude veb** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
 Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili bilo kom drugom jeziku). Ako ne znaš odakle da kreneš, samo napiši: **„Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.“** *(Stalni linkovi uvek vode na poslednju **Stable** verziju; numerisane **Beta** verzije nalaze se na stranici [Releases](https://github.com/almightypumpkin/looks-right/releases).)*
 

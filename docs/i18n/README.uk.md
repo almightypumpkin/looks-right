@@ -8,16 +8,16 @@
 
 Looks Right — AI-навичка для підбору одягу та взуття. Почніть із будь-якої речі, яка добре на вас сидить, фотографій речей із гардероба або кількох посилань на товари. Отримайте точний підбір розміру, готові образи з ваших речей або прозоре порівняння повної ціни з доставкою, митом, ПДВ і поверненням.
 
-[Сайт і приклади](https://looks-right.github.io/uk/) · [Встановлення (Українська)](INSTALL.uk.md) · [Реліз 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Усі релізи та бети](https://github.com/almightypumpkin/looks-right/releases) · [Ліцензія (Apache-2.0)](../../LICENSE) · [Безпека](../../SECURITY.md)
+[Сайт і приклади](https://looks-right.github.io/uk/) · [Встановлення (Українська)](INSTALL.uk.md) · [Реліз 1.0.1](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1) · [Усі релізи та бети](https://github.com/almightypumpkin/looks-right/releases) · [Ліцензія (Apache-2.0)](../../LICENSE) · [Безпека](../../SECURITY.md)
 
 ## Швидкий старт
 
 | Де використовуєте | Завантаження / встановлення | Постійне Stable-посилання |
 |---|---|---|
-| **CLI / агентні середовища** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · або [Основний ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **CLI / агентні середовища** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · або [Основний ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 | **Claude Code Marketplace** | `/plugin marketplace add almightypumpkin/looks-right` → `/plugin install looks-right@looks-right` | Автосинхронізація з `main` |
-| **Gemini (браузер/телефон) і звичайні чати** (Gems, Custom GPT, Claude/ChatGPT Projects) | [Looks Right 1.0.0 для Gemini та чатів](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
-| **ChatGPT Skills і Claude web** | [Looks Right 1.0.0](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **Gemini (браузер/телефон) і звичайні чати** (Gems, Custom GPT, Claude/ChatGPT Projects) | [Looks Right 1.0.1 для Gemini та чатів](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
+| **ChatGPT Skills і Claude web** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
 Перейдіть до [інструкції зі встановлення](INSTALL.uk.md) та ставте запитання українською (або будь-якою іншою мовою). Якщо не знаєте, з чого почати, напишіть: **«З чого почнемо? Покажи, чим ти можеш допомогти.»** *(Постійні посилання завжди ведуть на останній **Stable**-реліз; пронумеровані **Beta-пререлізи** доступні на [сторінці Releases](https://github.com/almightypumpkin/looks-right/releases).)*
 

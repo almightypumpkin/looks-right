@@ -6,14 +6,14 @@
 
 ## 1. Оберіть один архів
 
-| Застосунок | Версія 1.0.0 | Постійне Stable-посилання | Склад |
+| Застосунок | Версія 1.0.1 | Постійне Stable-посилання | Склад |
 |---|---|---|---|
-| Gemini (браузер/телефон) і звичайні чати (Gems, Custom GPT, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 плоских `.md`-файлів без CSV (`SKILL.md` + `01`–`09`, включно з умовами доставки ЄС/UK) |
-| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.0.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Тека `looks-right/` з усіма 84 файлами (гайди, 9 CSV, рецепти браузера) |
+| Gemini (браузер/телефон) і звичайні чати (Gems, Custom GPT, Claude/ChatGPT Projects) | [looks-right-gemini-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 плоских `.md`-файлів без CSV (`SKILL.md` + `01`–`09`, включно з умовами доставки ЄС/UK) |
+| ChatGPT Skills, Claude, Codex, Antigravity, Gemini CLI | [looks-right-v1.0.1.zip](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Тека `looks-right/` з усіма 84 файлами (гайди, 9 CSV, рецепти браузера) |
 
-Не використовуйте **Code → Download ZIP** для Gemini — завантажуйте архів із таблиці вище. [Контрольні суми SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
+Не використовуйте **Code → Download ZIP** для Gemini — завантажуйте архів із таблиці вище. [Контрольні суми SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/SHA256SUMS.txt)
 
-**Канали оновлень:** стабільні версії (`1.0.0`, **Latest**) завжди завантажуються за постійними посиланнями. Пронумеровані **бета-збірки** (`major.minor.patch-beta.N`, **Pre-release**) розміщуються на [сторінці Releases](https://github.com/almightypumpkin/looks-right/releases) і не перезаписують Stable.
+**Канали оновлень:** стабільні версії (`1.0.1`, **Latest**) завжди завантажуються за постійними посиланнями. Пронумеровані **бета-збірки** (`major.minor.patch-beta.N`, **Pre-release**) розміщуються на [сторінці Releases](https://github.com/almightypumpkin/looks-right/releases) і не перезаписують Stable.
 
 ## 2. Встановлення за застосунками
 
@@ -47,4 +47,4 @@
 
 > З чого почнемо? Покажи, чим ти можеш допомогти.
 
-Щоб переконатися, що читаються й довідкові файли (а не лише `SKILL.md`), виберіть навичку в новому чаті без вебпошуку та запитайте версію з `SKILL.md` і перший ідентифікатор даних з `online-leads`. Очікуються **`1.0.0`** і **`US-006`**.
+Щоб переконатися, що читаються й довідкові файли (а не лише `SKILL.md`), виберіть навичку в новому чаті без вебпошуку та запитайте версію з `SKILL.md` і перший ідентифікатор даних з `online-leads`. Очікуються **`1.0.1`** і **`US-006`**.
