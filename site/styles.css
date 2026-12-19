@@ -270,6 +270,15 @@ summary:focus-visible {
   width: 100%;
   color: inherit;
   vertical-align: top;
+  transition: opacity 0.2s ease;
+}
+
+.tiles-grid.has-active .tile-btn[aria-expanded="false"] {
+  opacity: 0.45;
+}
+
+.tiles-grid.has-active .tile-btn[aria-expanded="false"]:hover {
+  opacity: 0.85;
 }
 
 .tile-media {
@@ -279,6 +288,12 @@ summary:focus-visible {
   overflow: hidden;
   background-color: var(--tile);
   margin-bottom: 12px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.tile-btn[aria-expanded="true"] .tile-media {
+  border-bottom-color: var(--ink);
 }
 
 .tile-media img {
@@ -293,6 +308,14 @@ summary:focus-visible {
   transform: scale(1.025);
 }
 
+.tile-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
 .tile-title {
   display: block;
   font-size: 11px;
@@ -300,15 +323,30 @@ summary:focus-visible {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink);
-  margin-bottom: 4px;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
-  width: fit-content;
-  transition: border-color 0.15s ease;
+  transition: font-weight 0.15s ease;
 }
 
 .tile-btn[aria-expanded="true"] .tile-title {
-  border-bottom-color: var(--ink);
+  font-weight: 600;
+}
+
+.tile-state {
+  font-size: 14px;
+  line-height: 1;
+  color: var(--subtle);
+  flex-shrink: 0;
+}
+
+.tile-state::before {
+  content: "+";
+}
+
+.tile-btn[aria-expanded="true"] .tile-state {
+  color: var(--ink);
+}
+
+.tile-btn[aria-expanded="true"] .tile-state::before {
+  content: "\2212";
 }
 
 .tile-desc {
@@ -322,7 +360,7 @@ summary:focus-visible {
 
 .example-drawer {
   margin-top: 32px;
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--line);
   padding: 32px 0;
   background-color: var(--bg);
@@ -512,13 +550,13 @@ summary:focus-visible {
   appearance: none;
   background: transparent;
   border: 0;
-  border-bottom: 1px solid transparent;
+  border-bottom: 2px solid transparent;
   margin-bottom: -1px;
-  padding: 0 0 12px;
+  padding: 0 0 13px;
   font-family: var(--sans);
   font-size: 13px;
   font-weight: 400;
-  color: var(--subtle);
+  color: #767676;
   cursor: pointer;
   white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
@@ -530,7 +568,7 @@ summary:focus-visible {
 
 .tab-btn[aria-selected="true"] {
   color: var(--ink);
-  font-weight: 500;
+  font-weight: 600;
   border-bottom-color: var(--ink);
 }
 

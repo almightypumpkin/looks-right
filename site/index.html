@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -74,7 +74,10 @@
             <span class="tile-media">
               <img src="assets/photos/tile-fit.jpg" width="720" height="900" alt="Folded indigo denim jeans stacked neatly in studio light" loading="lazy" />
             </span>
-            <span class="tile-title">Fit check</span>
+            <span class="tile-head">
+              <span class="tile-title">Fit check</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
             <span class="tile-desc">Compare flat measurements, not guesses.</span>
           </button>
 
@@ -82,7 +85,10 @@
             <span class="tile-media">
               <img src="assets/photos/tile-fabric.jpg" width="720" height="900" alt="Stack of folded wool and ribbed cashmere sweaters in neutral tones" loading="lazy" />
             </span>
-            <span class="tile-title">Fabric &amp; value</span>
+            <span class="tile-head">
+              <span class="tile-title">Fabric &amp; value</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
             <span class="tile-desc">Check blends, weave and wear before paying.</span>
           </button>
 
@@ -90,7 +96,10 @@
             <span class="tile-media">
               <img src="assets/photos/tile-wardrobe.jpg" width="720" height="900" alt="Capsule selection of grey, cream, denim, navy and linen garments hanging against a pale wall" loading="lazy" />
             </span>
-            <span class="tile-title">Own wardrobe</span>
+            <span class="tile-head">
+              <span class="tile-title">Own wardrobe</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
             <span class="tile-desc">Build outfits from photos of what you own.</span>
           </button>
 
@@ -98,7 +107,10 @@
             <span class="tile-media">
               <img src="assets/photos/tile-shoes.jpg" width="720" height="900" alt="Pair of cognac brown leather penny loafers resting on a matte black wooden stool" loading="lazy" />
             </span>
-            <span class="tile-title">Local &amp; total cost</span>
+            <span class="tile-head">
+              <span class="tile-title">Local &amp; total cost</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
             <span class="tile-desc">Store stock, shipping, duties and returns.</span>
           </button>
         </div>
@@ -107,8 +119,8 @@
           <div class="drawer-panel" id="panel-fit" hidden>
             <div class="drawer-grid">
               <div>
-                <p class="drawer-label">You ask</p>
-                <p class="drawer-ask" id="prompt-fit">My grey trousers measure 41 cm flat at the waist, 31 cm thigh and 77 cm inseam. Which size matches closer across these two charts?</p>
+                <p class="drawer-label">Fit check · You ask</p>
+                <p class="drawer-ask" id="prompt-fit">Help me measure my favourite trousers flat, then tell me which size fits closer across these two size charts.</p>
                 <button class="btn-text" type="button" data-copy-target="prompt-fit">Copy prompt</button>
               </div>
               <div>
@@ -116,7 +128,7 @@
                   <p class="drawer-label">Looks Right</p>
                   <button class="btn-close" type="button" data-drawer-close>Close ×</button>
                 </div>
-                <p class="drawer-reply"><strong>Take 31 in Seller A</strong> (41.5 × 31.5 × 78 cm). Seller B size 32 matches the waist but runs 1.5 cm narrower in the thigh and 3 cm longer. Confirm whether Seller A’s chart is flat garment or body width before ordering.</p>
+                <p class="drawer-reply"><strong>Take 31 in the relaxed wool pair</strong> — waist and thigh sit closest to your benchmark. Size 32 in the slim twill pair matches the waist, but runs 1.5 cm tighter in the thigh and 3 cm longer at the hem. Confirm whether the chart lists flat garment or body width before paying.</p>
               </div>
             </div>
           </div>
@@ -124,8 +136,8 @@
           <div class="drawer-panel" id="panel-fabric" hidden>
             <div class="drawer-grid">
               <div>
-                <p class="drawer-label">You ask</p>
-                <p class="drawer-ask" id="prompt-fabric">Both coats cost about €280 and say “wool blend” for a damp daily commute. Which holds up better?</p>
+                <p class="drawer-label">Fabric &amp; value · You ask</p>
+                <p class="drawer-ask" id="prompt-fabric">I’m comparing two winter coats around €280 that both say “wool blend” for a cold, damp commute. Which fabric holds up better?</p>
                 <button class="btn-text" type="button" data-copy-target="prompt-fabric">Copy prompt</button>
               </div>
               <div>
@@ -133,7 +145,7 @@
                   <p class="drawer-label">Looks Right</p>
                   <button class="btn-close" type="button" data-drawer-close>Close ×</button>
                 </div>
-                <p class="drawer-reply"><strong>Pick Coat A.</strong> Its 80% wool / 20% polyamide melton weave with viscose lining breathes better and resists pilling. Coat B (45% wool / 55% polyester) feels soft in-store but wears faster at cuffs and pockets.</p>
+                <p class="drawer-reply"><strong>Go with the double-face melton coat</strong> (80% wool / 20% polyamide, viscose lining) — denser weave, breathes over knitwear and resists pilling. <strong>Skip the brushed bouclé blend</strong> (45% wool / 55% polyester, unlined sleeves): softer on the rack, wears quickly at cuffs and pockets.</p>
               </div>
             </div>
           </div>
@@ -141,8 +153,8 @@
           <div class="drawer-panel" id="panel-wardrobe" hidden>
             <div class="drawer-grid">
               <div>
-                <p class="drawer-label">You ask</p>
-                <p class="drawer-ask" id="prompt-wardrobe">Here are 12 photos from my closet for a three-day cool, rainy work trip. Build three outfits — only suggest buying if something truly blocks it.</p>
+                <p class="drawer-label">Own wardrobe · You ask</p>
+                <p class="drawer-ask" id="prompt-wardrobe">I’ll send photos of 10–12 pieces from my closet. Build three outfits for a cool, rainy three-day work trip — using only what I own.</p>
                 <button class="btn-text" type="button" data-copy-target="prompt-wardrobe">Copy prompt</button>
               </div>
               <div>
@@ -150,7 +162,7 @@
                   <p class="drawer-label">Looks Right</p>
                   <button class="btn-close" type="button" data-drawer-close>Close ×</button>
                 </div>
-                <p class="drawer-reply"><strong>No new garment needed.</strong> Pair the charcoal trousers, off-white knit and navy coat for Day 1; straight jeans and pale-blue shirt for Day 2; olive chinos and cardigan for Day 3. A 1.5 cm hem on the trousers cleans up all three pairs of shoes.</p>
+                <p class="drawer-reply"><strong>No new piece needed.</strong> Day 1: charcoal wool trousers, off-white fine knit and belted coat. Day 2: dark straight jeans, pale-blue shirt and knit over shoulders. Day 3: olive chinos, grey tee and navy cardigan. A 1.5 cm hem on the trousers cleans up all three pairs of shoes.</p>
               </div>
             </div>
           </div>
@@ -158,8 +170,8 @@
           <div class="drawer-panel" id="panel-cost" hidden>
             <div class="drawer-grid">
               <div>
-                <p class="drawer-label">You ask</p>
-                <p class="drawer-ask" id="prompt-cost">Where can I try these shoes in EU 42 locally, and is ordering from an EU shop actually cheaper after shipping, tax and returns?</p>
+                <p class="drawer-label">Local &amp; total cost · You ask</p>
+                <p class="drawer-ask" id="prompt-cost">Where can I try classic leather loafers in my size locally, and is ordering from a European online shop actually cheaper after shipping, duties and returns?</p>
                 <button class="btn-text" type="button" data-copy-target="prompt-cost">Copy prompt</button>
               </div>
               <div>
@@ -167,7 +179,7 @@
                   <p class="drawer-label">Looks Right</p>
                   <button class="btn-close" type="button" data-drawer-close>Close ×</button>
                 </div>
-                <p class="drawer-reply"><strong>Try locally first if width is uncertain.</strong> A €130 forwarded order looks cheaper than €170 in-store until shipping, duties and costly cross-border returns are counted. Every stock note stays tied to an official seller page.</p>
+                <p class="drawer-reply"><strong>Try locally first if you don’t know the last.</strong> The local boutique (€170, try before paying) beats the €130 forwarded EU order once shipping, import tax and costly cross-border returns are counted. Every stock note stays linked to an official store page.</p>
               </div>
             </div>
           </div>
@@ -186,7 +198,7 @@
           <ul class="statements">
             <li><strong>Free, no account</strong> — works inside Gemini, Claude or ChatGPT.</li>
             <li><strong>Private</strong> — your photos and measurements stay in your chat.</li>
-            <li><strong>Independent</strong> — Apache-2.0 open source, with no ads or affiliate links.</li>
+            <li><strong>Open source</strong> — with no ads or affiliate links.</li>
           </ul>
         </div>
       </div>
@@ -291,6 +303,6 @@
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

@@ -6,12 +6,14 @@
     var drawer = document.getElementById("example-drawer");
     if (!drawer) return;
 
+    var tilesGrid = document.querySelector(".tiles-grid");
     var triggers = Array.prototype.slice.call(document.querySelectorAll("[data-drawer-target]"));
     var panels = Array.prototype.slice.call(drawer.querySelectorAll(".drawer-panel"));
     var closeButtons = Array.prototype.slice.call(drawer.querySelectorAll("[data-drawer-close]"));
 
     function closeAll() {
       drawer.hidden = true;
+      if (tilesGrid) tilesGrid.classList.remove("has-active");
       triggers.forEach(function (btn) {
         btn.setAttribute("aria-expanded", "false");
       });
@@ -28,6 +30,7 @@
         return;
       }
 
+      if (tilesGrid) tilesGrid.classList.add("has-active");
       triggers.forEach(function (btn) {
         btn.setAttribute("aria-expanded", btn === trigger ? "true" : "false");
       });
