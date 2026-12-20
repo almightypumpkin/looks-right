@@ -1,23 +1,25 @@
+<p><img src="site/assets/mark.svg" width="48" height="48" alt="Looks Right" /></p>
+
 # Looks Right
 
 **Find clothes you’ll actually wear.**
 
-[Deutsch](docs/i18n/README.de.md) · **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Italiano](docs/i18n/README.it.md) · [Polski](docs/i18n/README.pl.md) · [Srpski](docs/i18n/README.sr.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md)
+[Deutsch](docs/i18n/README.de.md) · **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Italiano](docs/i18n/README.it.md) · [Polski](docs/i18n/README.pl.md) · [Русский](docs/i18n/README.ru.md) · [Srpski](docs/i18n/README.sr.md) · [Українська](docs/i18n/README.uk.md)
 
-Looks Right is an AI skill for choosing clothes and shoes. Start with a favourite pair of jeans, a photo of your wardrobe or a few product links. Get a size recommendation, an outfit you can put together today or a comparison of what you’d pay to have each option delivered.
+Looks Right is an AI skill for choosing clothes and shoes. Start with a garment that fits you well, photos of clothes from your wardrobe or a few product links. Get a size recommendation, an outfit you can put together today or a comparison of what you’d pay to have each option delivered.
 
-[Installation](INSTALL.md) · [What’s new in 1.0.0](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) · [Technical details](#technical-details) · [License](LICENSE) · [Security](SECURITY.md)
+[Website](https://looks-right.github.io/) · [Installation](INSTALL.md) · [What’s new in 1.0.1](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1) · [Technical details](#technical-details) · [License](LICENSE) · [Security](SECURITY.md)
 
 ## Get started
 
 | Where you use it | Download or install | Permanent latest link |
 |---|---|---|
-| **CLI / Agent tools** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · or [Standard ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **CLI / Agent tools** (`skills.sh`, Codex, Cursor, Antigravity, Gemini CLI, Claude Code) | `npx skills add almightypumpkin/looks-right` · or [Standard ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 | **Claude Code Marketplace** | `/plugin marketplace add almightypumpkin/looks-right` → `/plugin install looks-right@looks-right` | Auto-syncs from `main` |
-| **Gemini (web/phone) & regular chats** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.0 for Gemini & Chats](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
-| **ChatGPT Skills & Claude web** | [Looks Right 1.0.0](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
+| **Gemini (web/phone) & regular chats** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.1 for Gemini & Chats](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
+| **ChatGPT Skills & Claude web** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“What can you help me with?”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
+Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“Use Looks Right to help me choose clothes and shoes — show me where we can start.”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
 
 > **Spotted a changed store, missing market or rough edge?** [Open an issue](https://github.com/almightypumpkin/looks-right/issues/new/choose) (fictional examples only) — real-world tests directly shape the next release.
 
@@ -70,18 +72,18 @@ You can ask for exact matches only. Otherwise, useful alternatives stay visible 
 <details>
 <summary><strong>What’s inside the skill</strong></summary>
 
-The [release](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0) ships two packages built from the same source (plus permanent `looks-right.zip` and `looks-right-gemini.zip` aliases). **looks-right-v1.0.0.zip** contains the full skill (`looks-right/SKILL.md`, Markdown guides, 9 CSV tables and browser recipes) for agent apps. **looks-right-gemini-v1.0.0.zip** is a faster 10-file pure-Markdown package (`SKILL.md` at ZIP root, body under 8,000 characters routing directly to `01-fit-and-materials.md` … `09-forwarding-east-caucasus.md`, no CSVs or browser DOM recipes) built for Gemini Apps and regular chat assistants (Gems, Custom GPTs, Claude/ChatGPT Projects, Perplexity Spaces, Mistral Le Chat, Open WebUI). No separate calculator or local Python installation is required.
+The [release](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1) ships two packages built from the same source (plus permanent `looks-right.zip` and `looks-right-gemini.zip` aliases). **looks-right-v1.0.1.zip** contains the full skill (`looks-right/SKILL.md`, Markdown guides, 9 CSV tables and browser recipes) for agent apps. **looks-right-gemini-v1.0.1.zip** is a faster 10-file pure-Markdown package (`SKILL.md` at ZIP root, body under 8,000 characters routing directly to `01-fit-and-materials.md` … `09-forwarding-east-caucasus.md`, no CSVs or browser DOM recipes) built for Gemini Apps and regular chat assistants (Gems, Custom GPTs, Claude/ChatGPT Projects, Perplexity Spaces, Mistral Le Chat, Open WebUI). No separate calculator or local Python installation is required.
 
 You can ask questions in your preferred language. The host app determines whether the assistant can open links, inspect photos, run calculations or save records (see [connectors & settings in INSTALL.md](INSTALL.md#connect-files-web-search-and-memory-optional)).
 
-[Verify the ZIP with SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt) · [Version history](CHANGELOG.md) · [Data refresh log](DATA_LOG.md)
+[Verify the ZIP with SHA-256](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/SHA256SUMS.txt) · [Version history](CHANGELOG.md) · [Data refresh log](DATA_LOG.md)
 
 </details>
 
 <details>
 <summary><strong>Where the shopping information comes from</strong></summary>
 
-Version 1.0.0 includes a partial index of physical retail chains across 48 European markets and online storefronts across 49, plus selected online sellers and brands in the US, Japan, Canada and China. The Gemini & regular-chat package keeps all core guides, forwarding rules, regional tables, European physical chains and full European/UK online delivery terms (`07-europe-online.md`), omitting only street-level European branch tables so the assistant verifies exact addresses live on official locators. Coverage varies by market. The indexes help locate shops and products. They cannot confirm today’s price or stock.
+Version 1.0.1 includes a partial index of physical retail chains across 48 European markets and online storefronts across 49, plus selected online sellers and brands in the US, Japan, Canada and China. The Gemini & regular-chat package keeps all core guides, forwarding rules, regional tables, European physical chains and full European/UK online delivery terms (`07-europe-online.md`), omitting only street-level European branch tables so the assistant verifies exact addresses live on official locators. Coverage varies by market. The indexes help locate shops and products. They cannot confirm today’s price or stock.
 
 For a live search, Looks Right checks official pages for the requested market, product, colour and size. An item number or barcode helps distinguish the same product from a similar one. A size shown in a menu, an item available for delivery and a pair on a specific shelf are different claims. If a page is inaccessible, the result says what remains unknown.
 
@@ -99,4 +101,4 @@ For a live search, Looks Right checks official pages for the requested market, p
 
 [Report a problem](SUPPORT.md) · [Suggest a correction](CONTRIBUTING.md) · [License (Apache-2.0)](LICENSE) · [Notice & non-affiliation](NOTICE) · [Security](SECURITY.md)
 
-*Independent informational reference licensed under [Apache-2.0](LICENSE) (see [NOTICE](NOTICE)). Not affiliated with or endorsed by any listed brand, retailer, mall or carrier; verify live prices, sizing, taxes and return terms on official seller pages.*
+*Independent informational skill licensed under [Apache-2.0](LICENSE) (see [NOTICE](NOTICE)). Not affiliated with or endorsed by any listed brand, retailer, mall or carrier; verify live prices, sizing, taxes and return terms on official seller pages.*

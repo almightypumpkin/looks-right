@@ -1,21 +1,21 @@
 # Install Looks Right
 
-[Deutsch](docs/i18n/INSTALL.de.md) · **English** · [Español](docs/i18n/INSTALL.es.md) · [Français](docs/i18n/INSTALL.fr.md) · [Italiano](docs/i18n/INSTALL.it.md) · [Polski](docs/i18n/INSTALL.pl.md) · [Srpski](docs/i18n/INSTALL.sr.md) · [Русский](docs/i18n/INSTALL.ru.md) · [Українська](docs/i18n/INSTALL.uk.md)
+[Deutsch](docs/i18n/INSTALL.de.md) · **English** · [Español](docs/i18n/INSTALL.es.md) · [Français](docs/i18n/INSTALL.fr.md) · [Italiano](docs/i18n/INSTALL.it.md) · [Polski](docs/i18n/INSTALL.pl.md) · [Русский](docs/i18n/INSTALL.ru.md) · [Srpski](docs/i18n/INSTALL.sr.md) · [Українська](docs/i18n/INSTALL.uk.md)
 
-[Overview](README.md) · [Connectors & settings](#connect-files-web-search-and-memory-optional) · [Security](SECURITY.md)
+[Website](https://looks-right.github.io/) · [Overview](README.md) · [Connectors & settings](#connect-files-web-search-and-memory-optional) · [Security](SECURITY.md)
 
 ## Choose one download
 
-| App | Version 1.0.0 | Permanent latest link | What’s inside |
+| App | Version 1.0.1 | Permanent latest link | What’s inside |
 |---|---|---|---|
-| ChatGPT Skills, Claude, Codex, Antigravity or Gemini CLI | [Standard ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-v1.0.0.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Full skill (`looks-right/SKILL.md`, Markdown guides, 9 CSV tables, browser recipes) |
-| Gemini (web/phone) & regular chats (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Gemini & Chat ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/looks-right-gemini-v1.0.0.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 flat pure-Markdown files (`SKILL.md` at root + `01`–`09`, including full EU/UK online delivery terms, no CSVs) |
+| ChatGPT Skills, Claude, Codex, Antigravity or Gemini CLI | [Standard ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) | Full skill (`looks-right/SKILL.md`, Markdown guides, 9 CSV tables, browser recipes) |
+| Gemini (web/phone) & regular chats (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Gemini & Chat ZIP](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) | 10 flat pure-Markdown files (`SKILL.md` at root + `01`–`09`, including full EU/UK online delivery terms, no CSVs) |
 
-Use one of the two files above (bookmark the permanent latest link for future updates) or find them under **Assets** in the [release](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.0). GitHub’s **Source code** links and **Code → Download ZIP** contain the full repository rather than the Gemini-ready archive. [SHA-256 checksums](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.0/SHA256SUMS.txt)
+Use one of the two files above (bookmark the permanent latest link for future updates) or find them under **Assets** in the [release](https://github.com/almightypumpkin/looks-right/releases/tag/v1.0.1). GitHub’s **Source code** links and **Code → Download ZIP** contain the full repository rather than the Gemini-ready archive. [SHA-256 checksums](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/SHA256SUMS.txt)
 
-**Release channels:** Stable releases (`major.minor.patch`, currently **1.0.0**) are published as **Latest** and power the permanent links above. Early testers can optionally download numbered **Beta pre-releases** (`major.minor.patch-beta.N`) from the [Releases page](https://github.com/almightypumpkin/looks-right/releases) — pre-releases never overwrite the permanent Stable links.
+**Release channels:** Stable releases (`major.minor.patch`, currently **1.0.1**) are published as **Latest** and power the permanent links above. Early testers can optionally download numbered **Beta pre-releases** (`major.minor.patch-beta.N`) from the [Releases page](https://github.com/almightypumpkin/looks-right/releases) — pre-releases never overwrite the permanent Stable links.
 
-**Upgrading from an earlier version?** Keep your old ZIP and personal notes separately. Delete or disable the earlier copy before importing 1.0.0 so only one copy is active at a time.
+**Upgrading from an earlier version?** Keep your old ZIP and personal notes separately. Delete or disable the earlier copy before importing 1.0.1 so only one copy is active at a time.
 
 ## Gemini on a phone or in a browser
 
@@ -28,7 +28,7 @@ Use one of the two files above (bookmark the permanent latest link for future up
 
 If your phone does not offer the upload option, use a desktop browser with the same account. Web import, saving and live chat reading of bundled reference files have been verified in Gemini.
 
-> **Known Gemini bug (`Share skill` → `No files found`):** As of 19 December 2026, clicking **Share skill** in Gemini moves the skill package to Google Drive and immediately breaks chat access to all bundled reference files (`No files found` / `missing_files`), even after **Replace skill**. **Do not share this skill with Gemini’s Share button** — send the [permanent GitHub ZIP link](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) instead so each person imports their own copy. If you already clicked Share (or hit `No files found`), delete the skill in **Customize → Skills** *(warning: deleting a shared skill removes it for recipients too)*, refresh the page, and upload the ZIP fresh without sharing it.
+> **Known Gemini bug (`Share skill` → `No files found`):** As of 19 December 2026, clicking **Share skill** in Gemini moves the skill package to Google Drive and immediately breaks chat access to all bundled reference files (`No files found` / `missing_files`), even after **Replace skill**. **Do not share this skill with Gemini’s Share button** — send the [website page](https://looks-right.github.io/) or the [permanent GitHub ZIP link](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) instead so each person imports their own copy. If you already clicked Share (or hit `No files found`), delete the skill in **Customize → Skills** *(warning: deleting a shared skill removes it for recipients too)*, refresh the page, and upload the ZIP fresh without sharing it.
 
 > **Tip for checking store cards in Gemini:** Gemini skills cannot silently fetch arbitrary URLs on their own. When Looks Right finishes a search with a short **copy-and-send-back** block of 1–3 product links, copy and paste it right back into the chat so Gemini’s user-URL reader can inspect the SKU, department, colour and size selector directly. Still glance at the live sale price and active size button in your browser (Gemini may read a cached snapshot), or send a screenshot of the selected size to confirm it.
 
@@ -90,8 +90,8 @@ Looks Right works out of the box for sizing, fabric checks, wardrobe photos and 
 
 ## Try it
 
-> Help me measure my favourite jeans one step at a time. Let’s start with the waistband.
+> Use Looks Right to help me choose clothes and shoes — show me where we can start.
 
-To verify that reference files are actually readable (not just `SKILL.md`), select the skill (`@looks-right` in Gemini, or `/` in other apps) and ask in a fresh chat without using the web for the version in `SKILL.md` and the first data ID in `online-leads` (inside `05-global-online.md` in the Gemini/Chat ZIP, or `online-leads.csv` in the standard ZIP). Expect **1.0.0** and **US-006**.
+To verify that reference files are actually readable (not just `SKILL.md`), select the skill (`@looks-right` in Gemini, or `/` in other apps) and ask in a fresh chat without using the web for the version in `SKILL.md` and the first data ID in `online-leads` (inside `05-global-online.md` in the Gemini/Chat ZIP, or `online-leads.csv` in the standard ZIP). Expect **1.0.1** and **US-006**.
 
 To roll back, disable this copy and restore the previous one. [Get help](SUPPORT.md)
