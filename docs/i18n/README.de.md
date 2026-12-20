@@ -19,7 +19,7 @@ Looks Right ist ein KI-Skill für Kleidung, Schuhe, Passform und Garderobe. Star
 | **Gemini (Web/Mobil) & Standard-Chats** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.1 für Gemini & Chats](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills & Claude Web** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Folge der [Installationsanleitung](INSTALL.de.md) und stelle deine Frage einfach auf Deutsch (oder in jeder anderen Sprache). Wenn du nicht weißt, wo du anfangen sollst, schreib einfach: **„Wo fangen wir an? Zeig mir, wobei du mir helfen kannst.“** *(Die dauerhaften Links zeigen immer auf das aktuelle **Stable**-Release; nummerierte **Beta-Vorabversionen** findest du auf der [Releases-Seite](https://github.com/almightypumpkin/looks-right/releases).)*
+Folge der [Installationsanleitung](INSTALL.de.md) und stelle deine Frage einfach auf Deutsch (oder in jeder anderen Sprache). Wenn du nicht weißt, wo du anfangen sollst, schreib einfach: **„Nutze Looks Right, um mir bei Kleidung und Schuhen zu helfen — zeig mir, wo wir anfangen können.“** *(Die dauerhaften Links zeigen immer auf das aktuelle **Stable**-Release; nummerierte **Beta-Vorabversionen** findest du auf der [Releases-Seite](https://github.com/almightypumpkin/looks-right/releases).)*
 
 ## Was kann Looks Right?
 

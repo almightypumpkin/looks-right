@@ -19,7 +19,7 @@ Looks Right je AI skill za izbor odeće i obuće. Kreni od bilo kog komada koji 
 | **Gemini (veb/telefon) i obični četovi** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.1 za Gemini i četove](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills i Claude veb** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili bilo kom drugom jeziku). Ako ne znaš odakle da kreneš, samo napiši: **„Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.“** *(Stalni linkovi uvek vode na poslednju **Stable** verziju; numerisane **Beta** verzije nalaze se na stranici [Releases](https://github.com/almightypumpkin/looks-right/releases).)*
+Prati [uputstvo za instalaciju](INSTALL.sr.md) i postavi pitanje na srpskom (ili bilo kom drugom jeziku). Ako ne znaš odakle da kreneš, samo napiši: **„Koristi Looks Right da mi pomogneš oko izbora odeće i obuće — pokaži mi odakle da počnemo.“** *(Stalni linkovi uvek vode na poslednju **Stable** verziju; numerisane **Beta** verzije nalaze se na stranici [Releases](https://github.com/almightypumpkin/looks-right/releases).)*
 
 ## Šta Looks Right može da uradi?
 

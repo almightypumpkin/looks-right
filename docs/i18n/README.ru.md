@@ -19,7 +19,7 @@ Looks Right — AI-навык для подбора одежды и обуви. 
 | **Gemini (браузер/телефон) и обычные чаты** (Gems, Custom GPT, Claude/ChatGPT Projects) | [Looks Right 1.0.1 для Gemini и чатов](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills и Claude web** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Откройте [инструкцию по установке](INSTALL.ru.md) и задайте вопрос на русском (или любом другом языке). Если не знаете, с чего начать, напишите: **«С чего начнём? Покажи, чем ты можешь помочь.»** *(Вечные ссылки всегда отдают последнюю стабильную версию **Stable**; пронумерованные **Beta-пререлизы** лежат на [странице релизов](https://github.com/almightypumpkin/looks-right/releases).)*
+Откройте [инструкцию по установке](INSTALL.ru.md) и задайте вопрос на русском (или любом другом языке). Если не знаете, с чего начать, напишите: **«Используй навык Looks Right для подбора одежды и обуви — покажи, с чего начнём.»** *(Вечные ссылки всегда отдают последнюю стабильную версию **Stable**; пронумерованные **Beta-пререлизы** лежат на [странице релизов](https://github.com/almightypumpkin/looks-right/releases).)*
 
 ## Что умеет навык
 

@@ -45,6 +45,6 @@ Dla Gemini nie używaj **Code → Download ZIP** — pobierz bezpośrednio plik 
 
 ## 4. Pierwsza wiadomość i szybki test
 
-> Od czego zaczniemy? Pokaż, w czym możesz mi pomóc.
+> Użyj skilla Looks Right, aby pomóc mi dobrać ubrania i buty — pokaż, od czego zaczniemy.
 
 Aby upewnić się, że czytane są także pliki referencyjne, w nowym czacie bez wyszukiwania w sieci wybierz skill i poproś o wersję z `SKILL.md` oraz pierwsze ID z `online-leads`. Oczekiwany wynik: **`1.0.1`** oraz **`US-006`**.

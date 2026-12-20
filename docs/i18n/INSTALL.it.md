@@ -45,6 +45,6 @@ Non usare **Code → Download ZIP** per Gemini: scarica direttamente uno dei fil
 
 ## 4. Primo messaggio e verifica rapida
 
-> Da dove iniziamo? Mostrami in cosa puoi aiutarmi.
+> Usa Looks Right per aiutarmi a scegliere abbigliamento e scarpe — mostrami da dove iniziare.
 
 Per verificare che i file di riferimento siano leggibili, seleziona la skill in una nuova chat senza ricerca web e chiedi la versione in `SKILL.md` e il primo ID dati in `online-leads`. Risposta attesa: **`1.0.1`** e **`US-006`**.

@@ -45,6 +45,6 @@ Za Gemini ne koristi **Code → Download ZIP** — preuzmi direktno fajl iz tabe
 
 ## 4. Prva poruka i brza provera
 
-> Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.
+> Koristi Looks Right da mi pomogneš oko izbora odeće i obuće — pokaži mi odakle da počnemo.
 
 Da proveriš da li su i prateći fajlovi čitljivi, u novom četu bez veb pretrage izaberi skill i zatraži verziju iz `SKILL.md` i prvi ID iz `online-leads`. Očekivano: **`1.0.1`** i **`US-006`**.

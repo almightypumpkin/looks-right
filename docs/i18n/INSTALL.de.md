@@ -45,6 +45,6 @@ Nutze nicht **Code → Download ZIP** für Gemini — lade direkt eine der Relea
 
 ## 4. Erste Nachricht & Funktionstest
 
-> Wo fangen wir an? Zeig mir, wobei du mir helfen kannst.
+> Nutze Looks Right, um mir bei Kleidung und Schuhen zu helfen — zeig mir, wo wir anfangen können.
 
 Um zu prüfen, ob auch die Referenzdateien lesbar sind, wähle den Skill in einem neuen Chat ohne Websuche und frage nach der Version in `SKILL.md` sowie der ersten Daten-ID in `online-leads`. Erwartetes Ergebnis: **`1.0.1`** und **`US-006`**.

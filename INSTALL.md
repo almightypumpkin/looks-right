@@ -90,7 +90,7 @@ Looks Right works out of the box for sizing, fabric checks, wardrobe photos and 
 
 ## Try it
 
-> Where should we start? Show me what you can help with.
+> Use Looks Right to help me choose clothes and shoes — show me where we can start.
 
 To verify that reference files are actually readable (not just `SKILL.md`), select the skill (`@looks-right` in Gemini, or `/` in other apps) and ask in a fresh chat without using the web for the version in `SKILL.md` and the first data ID in `online-leads` (inside `05-global-online.md` in the Gemini/Chat ZIP, or `online-leads.csv` in the standard ZIP). Expect **1.0.1** and **US-006**.
 

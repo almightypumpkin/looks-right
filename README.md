@@ -19,7 +19,7 @@ Looks Right is an AI skill for choosing clothes and shoes. Start with a garment 
 | **Gemini (web/phone) & regular chats** (Gems, Custom GPTs, Claude/ChatGPT Projects) | [Looks Right 1.0.1 for Gemini & Chats](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-gemini-v1.0.1.zip) | [looks-right-gemini.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip) |
 | **ChatGPT Skills & Claude web** | [Looks Right 1.0.1](https://github.com/almightypumpkin/looks-right/releases/download/v1.0.1/looks-right-v1.0.1.zip) | [looks-right.zip](https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip) |
 
-Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“Where should we start? Show me what you can help with.”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
+Follow the [setup guide for your app](INSTALL.md). Open the skill and ask a question in your own language. If you’re unsure where to start, say **“Use Looks Right to help me choose clothes and shoes — show me where we can start.”** *(Permanent links and `main` always stay on the latest **Stable** release; numbered **Beta pre-releases** live on the [Releases page](https://github.com/almightypumpkin/looks-right/releases).)*
 
 > **Spotted a changed store, missing market or rough edge?** [Open an issue](https://github.com/almightypumpkin/looks-right/issues/new/choose) (fictional examples only) — real-world tests directly shape the next release.
 
