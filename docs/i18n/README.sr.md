@@ -4,7 +4,7 @@
 
 **Pronađi odeću koju ćeš zaista nositi.**
 
-[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **Srpski** · [Русский](README.ru.md) · [Українська](README.uk.md)
+[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · **Srpski** · [Українська](README.uk.md)
 
 Looks Right je AI skill za izbor odeće i obuće. Kreni od bilo kog komada koji ti dobro stoji, fotografija stvari iz garderobera ili nekoliko linkova iz prodavnica. Dobijaš precizan savet za veličinu, kombinacije od stvari koje već imaš ili realno poređenje ukupne cene sa dostavom, carinom i povratom.
 

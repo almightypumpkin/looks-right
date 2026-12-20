@@ -4,7 +4,7 @@
 
 **Znajdź ubrania i buty, które naprawdę będziesz nosić.**
 
-[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Polski** · [Srpski](README.sr.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
+[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Polski** · [Русский](README.ru.md) · [Srpski](README.sr.md) · [Українська](README.uk.md)
 
 Looks Right to skill AI pomagający wybierać ubrania i obuwie. Zacznij od dowolnego ubrania, które dobrze na Tobie leży, zdjęć ubrań ze swojej szafy albo kilku linków ze sklepów. Otrzymasz dobór rozmiaru, gotowe zestawy z posiadanych rzeczy albo przejrzyste porównanie całkowitego kosztu z dostawą, cłem i zwrotem.
 

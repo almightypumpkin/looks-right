@@ -4,7 +4,7 @@
 
 **Kleidung finden, die du wirklich trägst.**
 
-**Deutsch** · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Srpski](README.sr.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
+**Deutsch** · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Srpski](README.sr.md) · [Українська](README.uk.md)
 
 Looks Right ist ein KI-Skill für Kleidung, Schuhe, Passform und Garderobe. Starte mit einem Teil, das dir gut passt, Fotos von Teilen aus deinem Kleiderschrank oder ein paar Produktlinks. Du bekommst eine fundierte Größenempfehlung, kombinierbare Outfits aus deinen vorhandenen Teilen oder einen ehrlichen Gesamtpreis-Vergleich inklusive Versand, Zoll und Rücksendung.
 

@@ -4,7 +4,7 @@
 
 **Find clothes you’ll actually wear.**
 
-[Deutsch](docs/i18n/README.de.md) · **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Italiano](docs/i18n/README.it.md) · [Polski](docs/i18n/README.pl.md) · [Srpski](docs/i18n/README.sr.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md)
+[Deutsch](docs/i18n/README.de.md) · **English** · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Italiano](docs/i18n/README.it.md) · [Polski](docs/i18n/README.pl.md) · [Русский](docs/i18n/README.ru.md) · [Srpski](docs/i18n/README.sr.md) · [Українська](docs/i18n/README.uk.md)
 
 Looks Right is an AI skill for choosing clothes and shoes. Start with a garment that fits you well, photos of clothes from your wardrobe or a few product links. Get a size recommendation, an outfit you can put together today or a comparison of what you’d pay to have each option delivered.
 

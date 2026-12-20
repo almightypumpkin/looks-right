@@ -4,7 +4,7 @@
 
 **Знаходьте речі, які хочеться носити.**
 
-[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Srpski](README.sr.md) · [Русский](README.ru.md) · **Українська**
+[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Srpski](README.sr.md) · **Українська**
 
 Looks Right — AI-навичка для підбору одягу та взуття. Почніть із будь-якої речі, яка добре на вас сидить, фотографій речей із гардероба або кількох посилань на товари. Отримайте точний підбір розміру, готові образи з ваших речей або прозоре порівняння повної ціни з доставкою, митом, ПДВ і поверненням.
 

@@ -1,6 +1,6 @@
 # Install Looks Right
 
-[Deutsch](docs/i18n/INSTALL.de.md) · **English** · [Español](docs/i18n/INSTALL.es.md) · [Français](docs/i18n/INSTALL.fr.md) · [Italiano](docs/i18n/INSTALL.it.md) · [Polski](docs/i18n/INSTALL.pl.md) · [Srpski](docs/i18n/INSTALL.sr.md) · [Русский](docs/i18n/INSTALL.ru.md) · [Українська](docs/i18n/INSTALL.uk.md)
+[Deutsch](docs/i18n/INSTALL.de.md) · **English** · [Español](docs/i18n/INSTALL.es.md) · [Français](docs/i18n/INSTALL.fr.md) · [Italiano](docs/i18n/INSTALL.it.md) · [Polski](docs/i18n/INSTALL.pl.md) · [Русский](docs/i18n/INSTALL.ru.md) · [Srpski](docs/i18n/INSTALL.sr.md) · [Українська](docs/i18n/INSTALL.uk.md)
 
 [Website](https://looks-right.github.io/) · [Overview](README.md) · [Connectors & settings](#connect-files-web-search-and-memory-optional) · [Security](SECURITY.md)
 

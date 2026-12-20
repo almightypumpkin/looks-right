@@ -1,6 +1,6 @@
 # Встановлення Looks Right
 
-[Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · [Español](INSTALL.es.md) · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · [Srpski](INSTALL.sr.md) · [Русский](INSTALL.ru.md) · **Українська**
+[Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · [Español](INSTALL.es.md) · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · [Русский](INSTALL.ru.md) · [Srpski](INSTALL.sr.md) · **Українська**
 
 [Сайт](https://looks-right.github.io/uk/) · [Огляд](README.uk.md) · [Повна інструкція англійською](../../INSTALL.md) · [Допомога та Issues](../../SUPPORT.md)
 

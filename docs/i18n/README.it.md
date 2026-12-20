@@ -4,7 +4,7 @@
 
 **Trova capi che indosserai davvero.**
 
-[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · **Italiano** · [Polski](README.pl.md) · [Srpski](README.sr.md) · [Русский](README.ru.md) · [Українська](README.uk.md)
+[Deutsch](README.de.md) · [English](../../README.md) · [Español](README.es.md) · [Français](README.fr.md) · **Italiano** · [Polski](README.pl.md) · [Русский](README.ru.md) · [Srpski](README.sr.md) · [Українська](README.uk.md)
 
 Looks Right è una skill AI per scegliere abbigliamento e calzature con metodo. Parti da un capo che ti sta bene, dalle foto dei capi del tuo armadio o da alcuni link di negozi. Ottieni consigli sulle taglie, outfit con i capi che già possiedi o un confronto chiaro del costo totale con spedizione, dazi e resi.
 

@@ -1,6 +1,6 @@
 # Instalar Looks Right
 
-[Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · **Español** · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · [Srpski](INSTALL.sr.md) · [Русский](INSTALL.ru.md) · [Українська](INSTALL.uk.md)
+[Deutsch](INSTALL.de.md) · [English](../../INSTALL.md) · **Español** · [Français](INSTALL.fr.md) · [Italiano](INSTALL.it.md) · [Polski](INSTALL.pl.md) · [Русский](INSTALL.ru.md) · [Srpski](INSTALL.sr.md) · [Українська](INSTALL.uk.md)
 
 [Sitio web](https://looks-right.github.io/es/) · [Descripción general](README.es.md) · [Guía completa en inglés](../../INSTALL.md) · [Ayuda e Issues](../../SUPPORT.md)
 
