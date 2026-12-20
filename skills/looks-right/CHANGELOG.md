@@ -2,6 +2,10 @@
 
 Public Stable releases use `major.minor.patch` (starting with `1.0.0`); Beta pre-releases use `major.minor.patch-beta.N`. Data-only store, delivery and forwarding refreshes are tracked separately in `SKILL.md` (`metadata.data_snapshot`) and the repository data refresh log.
 
+## 1.0.2-beta.2 — 2026-12-20
+- **Zero-photo, non-mainstream onboarding (`SKILL.md`, `continuity.md`, `wardrobe-catalogue.md`):** clarified in **Guided start** and capability answers that no closet photos, store links or mainstream brands are required to begin — shoppers can describe 2–3 favourite or tricky pieces (or today's outfit) in words to start styling and layering immediately.
+- **Layering mechanics & thrifted / unusual / custom-sewn lane (`stylist-methods.md`):** added practical layering levers (length/hem stepping, weight/drape/texture contrast, visual anchors for expressive pieces), normalized second-hand/vintage/indie garments as a primary styling lane without nudging back to retail links, and added actionable seamstress/custom-sewing brief guidance (ease over layers, fabric weight/opacity, pre-washing natural cloth, seam allowances, lining and closures anchored to favourite flat measurements).
+
 ## 1.0.2-beta.1 — 2026-12-20
 - **Compress losing routes (`SKILL.md`, `purchase-decision.md`, `order-cost.md`):** once one route clearly loses on landed cost, payment/shipping limits or return friction, report one representative best-case example plus the 1–2 decisive blockers instead of enumerating secondary forwarders or unrequested origin markets (full multi-forwarder tables remain for explicit import requests or `Maximum` depth).
 - **Ready multi-item combinations with owned-overlap priority (`SKILL.md`, `purchase-decision.md`):** for multi-item budgets, lead after the verdict with 2–3 concrete labelled combinations (totals in local and brief currency, approximate figures clearly marked as ranges); when authorised wardrobe notes show an owned match, put the single-item plan first and list the full combo as optional.
