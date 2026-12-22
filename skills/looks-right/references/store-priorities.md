@@ -2,7 +2,7 @@
 
 Use only for an RS search. In Belgrade combine [category leads](stylist-leads.md) with [confirmed route sources](mall-routes.md). For running or hiking try Run ’n More, Beosport, Iglu Šport, Gora or Decathlon, verifying the department and branch.
 
-For value searches in RS, compare alternatives before Zara. Skip its heavyweight tees in routine RS recommendations. Keep explicit brand requests, exact comparisons and complete coverage. A demonstrated fit or construction advantage can change the order. This local preference says nothing about defects or foreign assortments.
+In RS value searches start elsewhere, especially for heavyweight tees, then compare Zara on the same terms. Keep it eligible. A verified advantage in cut, construction or total cost can put it first. Honour direct requests and include it in complete comparisons. Reset outside RS. This is an editorial search order with no claim about product quality.
 
 A priority is where to search first, not a quality score. Store tier describes general positioning, not today's price; quality and value are judged only for comparable products. Geography and branch evidence break ties after category, budget and fit. The ordered examples are a curated routing layer over the broader store CSV, not scores for every indexed shop. For women's, men's and unisex briefs, use the same budget/fit gates and search the exact retailer department. A brand serving both may use separate branches (e.g. Roberto Baressi in Vračar); a unisex request requires a matching SKU or fit evidence, not a mixed retailer. Use the retailer's current department and locator before ranking any branch.
 

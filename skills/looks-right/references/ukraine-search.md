@@ -1,6 +1,6 @@
 # Ukraine · local retail, search terms and cross-border imports
 
-Use only when the shopper is buying in or importing into Ukraine (`UA`, currency `UAH`, metric, `Europe/Kyiv`). Always confirm live postcode/branch service and current carrier terms before relying on a quote.
+Use only when the shopper is buying in or importing into Ukraine (`UA`, currency `UAH`, metric, `Europe/Kyiv`). First apply [geographic limits](europe.md#geographic-limits) to origin and destination. Always confirm live postcode/branch service and current carrier terms before relying on a quote.
 
 ## Domestic online retail (`europe-online.csv`, market `UA`)
 

@@ -2,23 +2,13 @@
 
 ## Wardrobe choices
 
-For a batch of clothing images, a wardrobe overview or a list with no clear task, use this **instead of the general introduction**. If the shopper is still uploading and asked you to wait, wait. Otherwise acknowledge only what is accessible. Offer these five choices once in the shopper's language using [Fast replies](continuity.md#fast-replies-and-interactive-choices) (use a native multiple-choice prompt tool if available, or invite a 1-line shorthand such as `1, 3 · office`), then pause. Example:
-
-> What would you like to do? Pick one or more numbers, or reply in your own words.
->
-> 1. **Catalogue** — sort items by category and flag possible duplicates.
-> 2. **Audit** — see what pairs well, what overlaps and what is missing.
-> 3. **Outfits** — build wearable combinations from your items for specific occasions.
-> 4. **Shopping plan** — decide what would genuinely add new combinations.
-> 5. **Full review** — run every stage in order and assemble a visual lookbook.
-
-Skip the menu for a clear request, an active task or a known continuation. Resolve numbers against the last menu actually shown. Follow free text, combinations and exclusions. A later narrower instruction wins. Reuse the current shopper's confirmed work. No shopping questionnaire for wardrobe advice. Respect “only” and strict formats. A choice by itself authorises neither persistence, contacting others, external image processing nor live product search.
+An open wardrobe request, a pile of photos or a list goes to [capsule.md](capsule.md). No menu: show something useful, then ask. Use the sections below when the person asks for that part only.
 
 ### Carry out the selection
 
 1. **Catalogue.** Use the photo rules below or work from descriptions. Give a compact, editable list by category with stable IDs, colour, cut, function when known, source frames, unresolved identities and availability. Keep multiple garments per frame and multiple views per garment distinct. No forced export or duplicate catalogue offer.
 2. **Audit.** Start with combinations that already work. Map usable pieces to the shopper's real occasions and conditions. Note versatile anchors, overlaps, useful rotation, isolated items and practical gaps with evidence. Distinguish “not shown” from “missing”. Name a concrete action for each priority, such as trying a pairing, keeping, checking fit, altering, repairing or waiting. Respect favourite and sentimental pieces. Never infer wear habits or insist on disposal.
-3. **Outfits.** Use [wardrobe-value.md](wardrobe-value.md) to build distinct wearable looks from confirmed available pieces. Give IDs with plain names, occasion and a practical styling detail. If something essential is missing, label partial or hypothetical combinations. No purchases by default. When the shopper is away from home or has no photos on hand, work directly from short text descriptions of 2–3 pieces (including thrifted, unusual or custom-made garments) without requiring closet photos first.
+3. **Outfits.** Use [wardrobe-value.md](wardrobe-value.md) to build distinct wearable looks from confirmed available pieces. Use plain names and one styling detail per look. Show item IDs only for catalogue work, requested tracking or genuine ambiguity. Keep occasion and item identities clear. If something essential is missing, label partial or hypothetical combinations. No purchases by default. For owned-only requests, keep prospective purchases out of every counted outfit. Show them separately as optional variations. For layering and custom garments follow [styling methods](stylist-methods.md#layering-unusual-and-custom-sewn-pieces). When the shopper is away from home or has no photos on hand, work directly from short text descriptions of 2–3 pieces (including thrifted, unusual or custom-made garments) without requiring closet photos first.
 4. **Shopping plan.** Apply [added outfits](wardrobe-value.md#added-outfits) to actual needs. Rank changes by practical gain within the shopper's budget and constraints. Include what to skip or defer and the best use of existing pieces first. A category or fit target is enough without a verified candidate. Only start store research on request, then apply search scope once.
 5. **Full review.** Work in sequence. Start with the inventory. Resolve only uncertainties that change the advice, such as what is worn, ill-fitting, unavailable or worth keeping. Relate it to routine, climate, dress code, taste and budget where relevant. Ask a short, targeted question only for missing essentials. Continue independent parts immediately. Audit, build outfits, then consider purchases only within the brief. Finish with a compact lookbook by occasion using those same IDs. Use authorised garment originals inline when supported per [outfit-photos.md](outfit-photos.md). Otherwise give text outfit cards with frame references where available. No invented pictures. Keep a person photo, rendering, private file or export subject to its own permissions. Do not make the shopper approve each stage.
 
@@ -28,11 +18,13 @@ Skip the menu for a clear request, an active task or a known continuation. Resol
 
 When the shopper wants to reproduce a fit or use the wardrobe for sizing, ask which similar piece fits just right for this use unless already clear. Follow [Measure a favourite](fit-profile-template.md#measure-a-favourite) with that item’s ID. A photo, frequent wear or ownership alone cannot establish fit. A measurement adds neither a purchase nor a wardrobe entry. Skip measuring during a simple inventory or styling request.
 
+For a linked personal project, use [private records](private-records.md) first. Its memory snapshot is separate from the wardrobe-v1 purchase ledger described below. Never write both automatically.
+
 ## One purchase
 
 A question about a listing or whether something could be saved is not a purchase record. First establish that a specific item exists and the shopper wants a draft or save. If either is missing, explain the limitation in words. Never create placeholder purchases, IDs or names from an advertisement.
 
-Use one stable ID per physical item. Assign facts only to the piece they describe. Never copy a colour, price, date, brand, cut, size, fibre or label between similar items. A statement about a purchase is a cue for a brief offer, never a save command. A direct request to save authorises just that record in the designated private store. Do not ask twice. On “yes” resolve the exact preceding offer. Clarify only an ambiguous item, owner, purpose or destination. An old shortlist or a basket proves neither payment nor possession.
+Use one stable ID per physical item. Assign facts only to the piece they describe. Never copy a colour, price, date, brand, cut, size, fibre or label between similar items. Without active [project consent](private-records.md), a purchase statement is only a cue for a brief offer. With it use the separate memory format for direct facts, never infer a purchase. A direct request to save authorises just that record in the designated private store. Do not ask twice. On “yes” resolve the exact preceding offer. Clarify only an ambiguous item, owner, purpose or destination. An old shortlist or a basket proves neither payment nor possession.
 
 Use `owned` when the shopper confirms keeping or using it, `ordered` for an order in transit or still on approval, `gift` for someone else, `returned`, `cancelled`, `repair` or `retired` when stated. An item received as a gift and in use is `owned` without a purchase. Use `unknown` when unclear. Only `owned` enters outfits, subject to actual availability. Change the same ID after receipt, return, alteration or repair with permission. Preserve the original purchase on a return. Never infer a refund, a date, a price, fit or a new preference.
 

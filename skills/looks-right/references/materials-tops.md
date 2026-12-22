@@ -1,5 +1,9 @@
 # Mid layers and tops (roughly 3–10 years)
 
+Price, softness and a fibre label alone cannot establish staple length, recycled content, ply count or lifespan. Compare regular prices separately from sale prices. Treat cuff recovery and density as clues, and flag missing construction evidence.
+
+**Pay more for a knit?** For rubbing, compare photos of the same version after similar wear at the sides and underarms, or at the elbows for desk use. Distinct balls after a few wears flag risk. An even halo, one bent elbow or a new studio shot cannot settle it. If trouble predates washing, start with wear. Check the care label against the routine. With similar comfort, warmth and care, favour the cheaper option unless the extra cost solves a demonstrated problem. Cuff spring tests shape only.
+
 | Item | Target | Allowance or trade-off | Quality concerns |
 |---|---|---|---|
 | 8 Sweaters, jumpers, cardigans | 100% virgin wool (Virgin / Pure New Wool, merino, lambswool, Shetland, Donegal), pure cashmere. Midseason wool/cotton 50/50 or 70/30, merino/silk | Up to 15–25% PA for support in fluffy or loose alpaca, mohair, bouclé. Superwash eases washing but may stretch wet. Aim for zero PES, flag traces ≤5%. Thin mass-market extra-fine merino (~19–19.5 µm) layers smoothly under jackets, but wears/holes faster at elbows and friction points and can turn translucent in light shades — compare knit density, cuff recovery and opacity in daylight against denser 2-ply wool | Acrylic, PES >5%, recycled wool/cashmere (pilling), EL even at cuffs, 85–90% cotton with 10–15% cashmere |

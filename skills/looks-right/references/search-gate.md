@@ -1,6 +1,9 @@
 # Search coverage and release gate
 
 ## Search depth
+
+For women’s jeans or trousers in Europe, once search scope is agreed, read [European fit guide](europe-fit.md) by symptom first. Compare a relevant cut with other local candidates. A brand guide alone never confirms a purchase option. If no close match, use the fit distinction in the wider search.
+
 A short answer can follow a detailed search. Carry answers through the current search. Skip discovery for supplied facts alone, a single product or a simple decision. Keep **buying-strategy / route advice** (e.g. comparing local retail vs EU/UK delivery vs buying on a trip) distinct from a full multi-store catalog sweep: answer a strategy question directly using verified market and forwarding rules before offering a live catalog search.
 
 **New broad product search.** Before browsing or planning coverage, check the brief and current search. If a chat started with a specific product (so this menu was skipped) and later widens to open alternatives or discovery, treat that turn as a **new broad search**. If depth or markets are open, ask once in one short message for missing choices only, including any essential missing destination or visit city. For an unresolved fit goal include one brief [reference request](fit-profile-template.md#measure-a-favourite) in the same turn (optional; never delay an actionable search or open a questionnaire); otherwise ask usual size only when needed. **Stop and wait** — do not run live web searches, print candidate tables or list verification links in that same turn, and never cite a paused or holiday-closed forwarder as a channel example.

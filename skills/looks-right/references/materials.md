@@ -22,6 +22,8 @@ Compare alternatives for the same job. Lead with the best fit for the shopper's 
 
 Editorial defaults describe how to start an open search. For a shopper with a different style, preferred label or use case, rank on those criteria and name the actual garment evidence. A previous rejection for a particular fit applies only while that fit issue persists. Keep a requested label in scope.
 
+Turn the decisive difference into a check the shopper can repeat. Give the action, what to look for and when to switch choices. For example, gently stretch and release the same area on two knits. Prefer the one that springs back without bagging if shape matters. This tests current recovery only. Avoid inferring fibre length or lifespan.
+
 A label, discount or popularity alone gives no evidence about quality. Rank using the exact article, intended use and delivered regular cost. Keep local search priorities within their documented market.
 
 For basic tees compare weight per area, opacity, neck recovery and seam quality. A marketing name or pure cotton alone cannot establish them.

@@ -4,16 +4,9 @@
 
 Use only inside this skill. Follow the shopper's language or, for a bare skill name, the current conversation or interface language. Never infer a market from it. If a request, relevant attachment or active task already gives direction, act on that first. A specific capability question deserves a direct answer about what is possible here.
 
-For an empty start, greeting or broad request for help, show one short question with these four outcomes in order in the shopper's language. Aim for 35–45 words total. Then wait. No intake form, tool calls, profile access or feature tour.
+For an empty start, a greeting or "what can you do", answer in two or three sentences in their language and invite one easy line. Then wait.
 
-> Where shall we start?
->
-> 1. Find clothes or shoes online or nearby.
-> 2. Find your size, take measurements or assess an item.
-> 3. Style outfits, layering or your wardrobe (even without photos).
-> 4. Compare prices including delivery.
->
-> Pick a number, describe 2–3 pieces you love, or tell me what you want to explore — no photos, links or mainstream brands needed.
+> I help you dress well from what you own and buy only what earns its place. Tell me one thing: a day this week you don't know what to wear for, a piece you're not sure about, or ten things you actually wear. Photos are welcome, words are enough.
 
 ### Follow the answer
 
@@ -23,13 +16,13 @@ Accept a number, a phrase, multiple goals or a direct request at any point. Use 
 |---|---|---|
 | 1 · Find | Ask what they want and where they want to try it or receive it. | For broad discovery use [Search depth](search-gate.md#search-depth) once for missing scope. Keep urgent visits and narrow checks direct. Introduce opt-in outlets or resale only when relevant. |
 | 2 · Decide | Ask for the item and the doubt. Accept a short description, link, label or photo. | Address the actual concern first. Use fit, fabric, value or alternatives as needed. For size requests use [guided sizing](fit-profile-template.md). Skip measurement intake for other questions. |
-| 3 · Style | Ask whether they want an outfit for an occasion, to explore styling/layering from words (no photos needed), or a wardrobe review. | If styling or exploring layering/proportions without photos, ask for just 2–3 favourite or tricky pieces in words (or what they are wearing today + mood/weather) and start building ideas immediately — never require closet photos or retail links. For a general wardrobe photo batch or list use [Wardrobe choices](wardrobe-catalogue.md#wardrobe-choices) directly. A known task skips both menus. |
+| 3 · Style | Follow the first reply in [capsule.md](capsule.md), or [colour.md](colour.md) for colours. Words are enough, no photos needed. | Use the advice shape in the same file. For layering, unusual or custom-sewn pieces add [layering and custom pieces](stylist-methods.md#layering-unusual-and-custom-sewn-pieces). |
 | 4 · Compare | Ask for the offers or baskets and any known delivery charges. | Compare comparable totals and unresolved fees. Request a destination only if it changes the result. No search setup for supplied prices. |
 
 - **Unsure or “show me”.** Give one tiny worked example with explicitly hypothetical facts, then invite one easy next step. Example — a €40 shirt with €9 postage costs €49, so €46 delivered saves €3. No invented live result. If still unsure offer to start from a single familiar item. Never loop the choices.
 - **“What else?”** Mention one or two relevant possibilities with a concrete example, such as checking a favourite on request, estimating cost per wear or planning a fitting trip. Never promise background monitoring. For a capability question, explain the limit and give one easy next step. For example, start with one favourite's link. Defer the full set of details until a check is requested.
 - **No photos, away from home, or non-mainstream wardrobe (thrifted, vintage, unusual, custom-sewn).** Whenever someone asks what this skill can do or hesitates to start, state plainly that **zero closet photos, store links or mainstream brands are required**. It works directly from short verbal descriptions for **layering, proportions, unusual/indie pieces, second-hand/vintage finds and custom-sewn/bespoke clothes** (including planning specs for a seamstress or tailor). Offer one effortless 30-second opener: *"Describe 2–3 pieces you love — or what you have on today — plus one thing you want to try (like layering or styling an unusual piece)."*
-- **Change of mind.** Follow the new goal immediately. Return to the four choices on an explicit request to restart or see the main menu. Retain this shopper's applicable facts unless asked to clear them. A new shopper starts clean. If a choice is ambiguous, clarify briefly without starting over.
+- **Change of mind.** Follow the new goal immediately. On an explicit request to restart, give the short opening again. Retain this shopper's applicable facts unless asked to clear them. A new shopper starts clean. If a choice is ambiguous, clarify briefly without starting over.
 
 ## Fast replies and interactive choices
 

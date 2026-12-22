@@ -2,6 +2,19 @@
 
 Public Stable releases use `major.minor.patch` (starting with `1.0.0`); Beta pre-releases use `major.minor.patch-beta.N`. Data-only store, delivery and forwarding refreshes are tracked separately in `SKILL.md` (`metadata.data_snapshot`) and the repository data refresh log.
 
+## 1.0.2-beta.3 — 2026-12-22
+
+- **Starts from the person, not from shops (`SKILL.md`).** The first reply gives something usable, then asks a few short questions about body, colouring, clothes, days, taste and budget. The opening menus are gone.
+- **Wardrobe to capsule (`capsule.md`).** Sorts a random wardrobe into wearable pieces, checks every pair, names the pairs that fail, builds looks for real days and suggests one purchase at a time, or none.
+- **Colours for the face (`colour.md`).** A first guess from eyes, hair and beard plus a window test at home. No season label stated as fact.
+- **Buy, choose or return (`buy-or-return.md`).** A decision, its reason and one test that would reverse it.
+- **Shops, sizes, prices and delivery** keep their rules, now in `shopping-rules.md`.
+- **Fit guides.** 11 checks for common fit complaints, 37 comparisons of women’s jeans and trousers from 25 European brands, and dated product guides for Germany, the UK, Serbia and the US.
+- **Clearer decisions.** Compares the real difference between offers and the cost after a refund, revisits a choice after a failed fitting, and drafts the exact question for a shop when only the seller can answer it.
+- **Private wardrobe notes.** A portable text snapshot and a consent rule for saving. Nothing personal is bundled.
+- **Chat package.** Links lead to sections in the nine knowledge files.
+- The data snapshot stays at 2026-12-19.
+
 ## 1.0.2-beta.2 — 2026-12-20
 - **Zero-photo, non-mainstream onboarding (`SKILL.md`, `continuity.md`, `wardrobe-catalogue.md`):** clarified in **Guided start** and capability answers that no closet photos, store links or mainstream brands are required to begin — shoppers can describe 2–3 favourite or tricky pieces (or today's outfit) in words to start styling and layering immediately.
 - **Layering mechanics & thrifted / unusual / custom-sewn lane (`stylist-methods.md`):** added practical layering levers (length/hem stepping, weight/drape/texture contrast, visual anchors for expressive pieces), normalized second-hand/vintage/indie garments as a primary styling lane without nudging back to retail links, and added actionable seamstress/custom-sewing brief guidance (ease over layers, fabric weight/opacity, pre-washing natural cloth, seam allowances, lining and closures anchored to favourite flat measurements).

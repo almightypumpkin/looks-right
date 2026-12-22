@@ -2,6 +2,12 @@
 
 Use for a delivered quote, comparison across merchants, splitting an order, or questions about charges and return terms. For a closed example use only supplied facts, keep the labels and explain any missing figure. Never take a purchase action to fill a gap.
 
+For supplied offers, give the best action first. Show the gap to the next option, including any charge that would wipe out the saving. Keep other routes to one line each unless the shopper asks for the breakdown. A fit check that avoids a costly mistake may decide the purchase.
+
+**Keeping and returning are different outcomes.** Keep = delivered price. Return loss = what was paid minus the refund plus any separately paid return charges. Count a fee withheld from the refund only once. If the item price is fully refunded, it drops out of the loss. A temporary cash outlay before the refund is not the final cost. If the refund is uncertain, state the assumption or leave that part open. Do not silently re-open terms the shopper already gave.
+
+For a small basket, compare all assignments of items to sellers, including each mixed order. Reapply thresholds per actual shipping charge group. Show the competing totals side by side when asked for the calculation.
+
 ## One decision per route
 
 1. Start from an exact orderable unit per [same-item.md](same-item.md). Pin currency, quantity, storefront, actual seller, shipping service and destination (territory and postcode when needed). Confirm which party fulfils each parcel and who handles defects, returns and refunds. The platform name alone does not identify that party.

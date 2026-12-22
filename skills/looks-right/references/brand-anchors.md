@@ -2,6 +2,8 @@
 
 Use this list as a neutral starting point across women's, men's, unisex and kids categories in the chosen market — never as a style mandate. Confirm availability, quality and orderability directly at the seller. Compare candidates using [fabric checks](materials.md), regular price and fit, and keep qualifying options from other brands that match the shopper's requested aesthetic. Any second-hand search requires shopper opt-in.
 
+For everyday basics start with a familiar shop if useful, then a local alternative. Use only relevant leads and check the actual market.
+
 | Category | What to check | What to verify |
 |---|---|---|
 | Wool coats & overcoats | Men's/unisex — Suitsupply, ARKET, COS (selectively), Poszetka (second-hand DE/UK — JOOP!, BOSS, Schneiders / Steinbock loden). Women's — ARKET, COS, Massimo Dutti, Hobbs, Reiss, Harris Wharf London, Weekend Max Mara, Sessùn | Body and sleeve lining, wool share, hem width, insulation |
@@ -12,6 +14,7 @@ Use this list as a neutral starting point across women's, men's, unisex and kids
 | Fine merino, cashmere & sweatshirts | Uniqlo (Extra Fine Merino, Uniqlo U), Muji, ARKET, COS, Sézane, Filippa K, Johnstons of Elgin, Sunspel (sales/second-hand) | Knit density, cuffs, pilling risk and interior knit structure |
 | Shirts (Oxford, flannel, linen) | Uniqlo, Muji, Portuguese Flannel, Kamakura (second-hand/UK), COS, ARKET | Fabric finish, collar roll, opacity and shrinkage |
 | Overshirts, chore coats & modern streetwear | Universal Works, Vetra, Carhartt WIP, Folk, Norse Projects, A.P.C. | Cloth weight/density, cut proportions and sleeve mobility |
+| Everyday women’s jeans and trousers | M&S, Next, Uniqlo, Levi’s. For a specific fit use [European cut comparisons](europe-fit.md) | Separate rise, thigh room and inside leg. Confirm length in the required size |
 | Jeans (100% cotton & low-stretch) | Levi's (100% cotton variants), Nudie Jeans (free lifetime repairs), ARKET, Closed, Edwin, Japan Blue | Denim treatment, rise, thigh room, recovery and elastane share |
 | Corduroy & chinos | Cordings, Universal Works, Spoke London, Muji, COS | Knee bagging / recovery |
 | Tailoring & wool trousers | Men's — Suitsupply, Poszetka, Natalino, Berg & Berg (second-hand DE/IT — Hiltl, Boglioli). Women's — Reiss, Filippa K, COS, Massimo Dutti, ARKET | Shoulder, balance, lining and drape |

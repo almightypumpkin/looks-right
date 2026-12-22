@@ -85,8 +85,24 @@
       "notes": "Site access observations and catalog recipes."
     },
     {
+      "name": "europe-womens-bottoms",
+      "glob": "references/bottoms-*.md",
+      "max_age_days": 30,
+      "cadence": "monthly",
+      "priority_weight": 3,
+      "notes": "DE, GB and RS product measurements. Dates refer to text reads. Reopen each variant for a current offer."
+    },
+    {
+      "name": "us-womens-bottoms",
+      "glob": "references/{us-jeans,us-pants}.md",
+      "max_age_days": 30,
+      "cadence": "monthly",
+      "priority_weight": 3,
+      "notes": "US women's dated product measurement leads. Reopen a matching product and chart at use time."
+    },
+    {
       "name": "protocol-example-links",
-      "glob": "references/{branch-stock,fitting-protocol,garment-measurements,order-evidence}.md",
+      "glob": "references/{branch-stock,europe-fit,fitting-protocol,fit-signals,garment-measurements,order-evidence}.md",
       "max_age_days": 180,
       "cadence": "biannual",
       "priority_weight": 5,

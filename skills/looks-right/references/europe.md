@@ -2,7 +2,7 @@
 
 Use for discovery, including questions about chains by country. The snapshot is partial. It covers named brand stores, including franchises and own-label chains. It does not establish ownership, every label sold inside a store, or the full range of any branch. The `multibrand` group includes selected multi-brand retailers and department stores. Count a shop under its own banner only. Keep the shopper's requested channels in a live search. Do not restrict purchases to indexed sellers.
 
-## Geographic limits for this private edition
+## Geographic limits
 
 Respect these limits before research, recommendations, routing, hours, direct requests, closure checks and online lookups. Check both dispatch and destination. Do not fall back to a nearby place, another country label, a size guide or a seller search to bypass a limit. With uncertain boundaries ask which eligible location to use. These rules define shopping coverage only.
 

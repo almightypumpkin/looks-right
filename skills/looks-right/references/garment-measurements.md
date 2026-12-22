@@ -1,5 +1,11 @@
 # Garment measurements: source, normalize, compare
 
+Women’s jeans and trousers in [Germany](bottoms-de.md), [the UK](bottoms-gb.md) and [Serbia](bottoms-rs.md). Consult a matching dated guide only for a missing cut or a listed model. Verify the exact variant locally.
+
+For US women’s denim or trousers see [jeans](us-jeans.md) or [pants](us-pants.md) for scoped garment measurements.
+
+For a specific pull, gap or fold, use [fit signals](fit-signals.md) to identify which dimension or cut to compare.
+
 Use before ranking when garment fit is a hard filter. Keep size label, numerical measurements, online status, and named-branch status separate. With a soft target, describe likely differences and the useful fitting test. An unpublished measurement affects confidence, never proves a poor fit. Compare what is comparable now.
 
 **Size confidence.** For each recommended variant state the size confidence with its reason: high (comparable garment measurement inside the shopper's tolerance), medium (body chart, dated chart, or the shopper is between sizes), low (size label alone — letter or numeric — without a matching measurement or chart). When between sizes, name the safer choice and why (non-stretch fabric or layering underneath → the larger size; check sleeve and length too). Flag final-sale or no-return items next to any size that is not high confidence.
@@ -53,7 +59,7 @@ Dress shirts photographed only tucked with a tie or suit are not evidence for un
 - **Bust / cup support (dresses, shirts, swimwear):** distinguish flat garment chest from cup depth, dart placement, button-placket gape, and strap adjustability. For structured swimwear on fuller cups, prefer numeric band/cup sizing and documented support (underwire/straps) over generic S/M/L labels.
 
 ## Category-specific measurement traps
-- **Measure trouser waist at the target rise:** measure body waist at the exact height where the target trouser sits (`low`, `mid` or `high` rise), not automatically at the natural navel waist — the difference is often 5–10 cm.
+- **Measure trouser waist at the target rise:** measure body waist at the exact height where the target trouser sits (`low`, `mid` or `high` rise), not automatically at the natural navel waist — a difference in front rise alone cannot predict either the height change on the body or the required waistband width. If the rise is changing, start with a level tape around the body where the new waistband should sit. Check comfort standing and seated. A loop scaled to twice a known flat, relaxed waistband width can illustrate tightness or slack for a straight, non-stretch band. It cannot predict size. Compare body charts with body measurements and garment charts with equivalent garment measurements. Allow for ease and stretch.
 - **Raw / unwashed cotton denim:** soak or wash unwashed 100% cotton denim before hemming; even `sanforized` denim carries roughly 1–3% residual shrinkage (often noticeable in length), while `unsanforized` denim can shrink roughly 8–10%.
 - **Footwear lasts, slip-ons and lacing:** on pointed or narrow lasts, insole cm alone overstates usable toe room because the very tip cannot hold toes. Slip-on loafers, mules and ballet flats lack laces to lock the instep — check heel retention carefully rather than assuming a laced-sneaker size transfers directly. Open-vamp `Derby` lacing accommodates high insteps more easily than closed-vamp `Oxford / Balmoral` lacing.
 - **Eyewear frame sizing:** compare the three millimetre numbers stamped inside a comfortable existing frame (`lens width – bridge width – temple length`, e.g. `48-18-140`, ISO 8624 boxing system). Solid acetate frames without metal nose-pad arms have very little bridge adjustability unless cut in a low-bridge/alternative fit.

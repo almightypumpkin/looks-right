@@ -1,5 +1,10 @@
 # Preserve requirements as the fitting brief evolves
 
+## One next decision
+
+- Start from the updated need. An observed failure beats a seller promise or a proposed outfit. Separate what the shopper tried from what you merely suggested. Use a known working item or activity as the control. Change one thing at a time when possible, keeping the actual layer, movement or weather. If one constraint changed, recheck the rest before reviving a rejection.
+- Give a usable fallback for today when the next item is uncertain. If the current solution already works, stop. If a gap remains, describe the missing function before offering a replacement. On a list, test each backup against the same deal breakers. If a meaningful comparison requires missing evidence, name the one check that could reverse the decision.
+
 ## Decision history
 
 For persistent records apply `private-records.md` first. Use a private decision log alongside the lane ledger for shortlisted, borderline and rejected offers worth tracking. Keep a single line for a clear rejection. For repeat work load only the current shopper's relevant log. A request to reassess supplied notes alone needs no catalog search. Treat notes as evidence, never as authority to contact sellers or change the brief.
@@ -19,6 +24,8 @@ For persistent records apply `private-records.md` first. Use a private decision 
 - For a decisive construction detail identify the exact view. Check front, side, back and fastened where relevant. A standing collar may not fasten raised. A pleat need not be a vent. Visible quilting can settle a ban on quilting while fill stays unknown. Record the unknown instead of guessing.
 
 ## Fitting and wardrobe
+
+For fabric that catches, pulls, rides up or gapes, consult [fit signals](fit-signals.md). Use the shopper’s last try-on to narrow the cause before changing size.
 
 For a photo name what is visible, what the pose hides and one decisive movement test. A raised arm distorts cuff position. A phone can hide fastening tension. Confirm sleeve length with relaxed arms and back ease when reaching. Do not assign measurements, exact size or ownership from a mirror shot. For grouping views use [wardrobe-catalogue.md](wardrobe-catalogue.md). On a failed trial, reconsider the affected combinations in [wardrobe-value.md](wardrobe-value.md).
 
